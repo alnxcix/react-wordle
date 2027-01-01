@@ -1,1 +1,25 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/react-wordle/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="apple-touch-icon" href="/react-wordle/logo192.png"/><link rel="manifest" href="/react-wordle/manifest.json"/><title>React Wordle</title><script defer="defer" src="/react-wordle/static/js/main.1abdd185.js"></script><link href="/react-wordle/static/css/main.86b648f4.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Guess the five-letter word in six tries, then learn what it means." />
+    <meta name="theme-color" content="#1f1a17" />
+    <link rel="icon" href="/react-wordle/icon-192.png" />
+    <link rel="apple-touch-icon" href="/react-wordle/icon-192.png" />
+    <link rel="manifest" href="/react-wordle/manifest.webmanifest" />
+    <title>React Wordle</title>
+    <script>
+      // Runs before first paint so a saved theme never flashes the other one.
+      try {
+        document.documentElement.style.colorScheme = localStorage.getItem("react-wordle:theme") || "";
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="/react-wordle/assets/index-60vM4XJ6.js"></script>
+    <link rel="stylesheet" crossorigin href="/react-wordle/assets/index-DcULlBZC.css">
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to play.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
