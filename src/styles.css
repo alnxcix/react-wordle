@@ -1,0 +1,688 @@
+/* light-dark() follows `color-scheme`: the system by default, or the one ThemeToggle sets on <html>. */
+:root {
+  color-scheme: light dark;
+  scroll-behavior: smooth;
+
+  --paper: light-dark(#f3eee3, #17130f);
+  --ink: light-dark(#211b15, #ece5d6);
+  --muted: light-dark(#665d50, #aba18e);
+  --speck: light-dark(#211b1520, #ece5d61c);
+  --panel: light-dark(#ddd7c6, #27221b);
+  --line: light-dark(#b5ad99, #4a4236);
+
+  --accent: #ee5a36;
+  --accent-edge: #a93b1f;
+  --on-accent: #1b1611;
+
+  --case: light-dark(#d3cdbf, #38332b);
+  --case-light: light-dark(#e6e1d5, #4a443a);
+  --case-edge: light-dark(#9d9686, #0b0907);
+  --bezel: light-dark(#4a473f, #0e0c0a);
+
+  --lcd: light-dark(#abba95, #1b2517);
+  --lcd-ink: light-dark(#1d2719, #b9d69c);
+  --lcd-dim: light-dark(#94a47f, #2b3a24);
+  --lcd-line: light-dark(#7d8d6a, #43583a);
+
+  --key: light-dark(#f3eee3, #574f43);
+  --key-ink: light-dark(#211b15, #f3eee3);
+  --key-off: light-dark(#b7b0a0, #2b2721);
+  --key-off-ink: light-dark(#4a4438, #a0967f);
+
+  --display: "Silkscreen", monospace;
+  --text: "Departure Mono", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+/* Two-pixel checkerboard, the halftone of the banner art. Declared where --dither-ink is set,
+   because a variable on :root would resolve there instead. */
+.tile,
+.key,
+.plate {
+  --dither:
+    conic-gradient(var(--dither-ink) 25%, #0000 0 50%, var(--dither-ink) 0 75%, #0000 0) 0 0 / 4px
+    4px;
+}
+
+body {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  color: var(--ink);
+  /* Departure Mono is drawn on an 11px grid, so sizes stay on multiples of 5.5px. */
+  font: 16.5px / 1.4 var(--text);
+  background: radial-gradient(var(--speck) 1.5px, #0000 2px) 0 0 / 24px 24px var(--paper);
+}
+
+#root {
+  width: 100%;
+  max-width: 1160px;
+}
+
+h1,
+h2,
+p,
+ol,
+dl,
+dd {
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---- Layout ---- */
+
+.frame {
+  display: grid;
+  grid-template: "intro device" auto "panels device" 1fr "hints hints" auto / minmax(0, 1fr) 420px;
+  gap: 20px 32px;
+  padding: 20px;
+  border: 4px dotted var(--ink);
+}
+
+.intro {
+  grid-area: intro;
+}
+
+.device {
+  grid-area: device;
+}
+
+.panels {
+  grid-area: panels;
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: start;
+  gap: 20px;
+}
+
+.hints {
+  grid-area: hints;
+}
+
+/* ---- Banner and title ---- */
+
+.banner {
+  position: relative;
+  height: 176px;
+  overflow: hidden;
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+  margin: 5px;
+  background: url("./assets/banner.png") right center / 800px 176px #1b1611;
+  image-rendering: pixelated;
+}
+
+.ship {
+  position: absolute;
+  top: 54px;
+  /* Starts with its nose showing, ends just over the planet's horizon. */
+  right: calc(100% - 76px - var(--progress) * (100% - 236px));
+  width: 396px;
+  transition: right 1s steps(24);
+}
+
+.ship.lost {
+  /* Engine off: hides the exhaust, which fills the left 86% of the sprite. */
+  clip-path: inset(0 0 0 86%);
+  transform: rotate(24deg);
+  transform-origin: 93% 50%;
+}
+
+.title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin-top: 20px;
+}
+
+h1 {
+  font: 700 40px / 1 var(--display);
+  letter-spacing: -1px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* ---- Buttons ---- */
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.pill {
+  padding: 5px 14px 6px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  box-shadow: 0 4px 0 var(--ink);
+}
+
+.pill.accent {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent-edge);
+  box-shadow: 0 4px 0 var(--accent-edge);
+}
+
+.pill:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--ink);
+}
+
+.theme-toggle {
+  display: flex;
+  padding: 0;
+  overflow: hidden;
+}
+
+.theme-toggle span {
+  padding: 5px 11px 6px;
+}
+
+.day {
+  color: light-dark(var(--paper), var(--muted));
+  background: light-dark(var(--ink), #0000);
+}
+
+.night {
+  color: light-dark(var(--muted), var(--paper));
+  background: light-dark(#0000, var(--ink));
+}
+
+/* ---- Device ---- */
+
+.device {
+  align-self: start;
+  padding: 22px 22px 18px;
+  border-radius: 26px 26px 34px 34px;
+  background: linear-gradient(100deg, var(--case-light), var(--case) 30%);
+  box-shadow:
+    inset 2px 2px 0 var(--case-light),
+    inset -3px -5px 0 var(--case-edge),
+    0 18px 30px -12px #0006;
+}
+
+.lcd {
+  color: var(--lcd-ink);
+  /* Faint pixel grid over the glass. */
+  background:
+    linear-gradient(#0000 2px, #00000009 0) 0 0 / 3px 3px,
+    linear-gradient(90deg, #0000 2px, #00000009 0) 0 0 / 3px 3px,
+    var(--lcd);
+  border: 6px solid var(--bezel);
+  border-radius: 8px;
+  box-shadow: inset 0 3px 8px #0004;
+}
+
+.board-lcd {
+  padding: 12px;
+}
+
+.message {
+  margin: 10px 0 16px;
+  padding: 5px 12px 7px;
+  text-align: center;
+}
+
+.grille {
+  width: 168px;
+  height: 27px;
+  margin: 18px auto 0;
+  background: radial-gradient(var(--case-edge) 2.5px, #0000 3px) 0 0 / 12px 9px;
+}
+
+/* ---- Board ---- */
+
+.board {
+  display: grid;
+  gap: 6px;
+  list-style: none;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+
+.tile {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: var(--tile, clamp(40px, 6vh, 56px));
+  font: 700 32px / 1 var(--display);
+  text-transform: uppercase;
+  border: 2px solid var(--lcd-line);
+}
+
+.tile[data-filled="true"] {
+  border-color: var(--lcd-ink);
+}
+
+.tile[data-mark="correct"] {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--on-accent);
+}
+
+.tile[data-mark="present"] {
+  --dither-ink: var(--lcd-ink);
+  background: var(--dither);
+  border: 2px solid var(--lcd-ink);
+  isolation: isolate;
+}
+
+/* A clear plate keeps the letter readable on the halftone. */
+.tile[data-mark="present"]::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 5px;
+  background: var(--lcd);
+}
+
+.tile[data-mark="absent"] {
+  color: light-dark(#36422d, #8ba374);
+  background: var(--lcd-dim);
+  border-color: #0000;
+}
+
+.shake {
+  animation: shake 0.3s steps(6);
+}
+
+@keyframes shake {
+  25%,
+  75% {
+    transform: translateX(-6px);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+}
+
+/* The last tile ends at 4 * 0.18s + 0.36s, just inside REVEAL_MS in App.tsx. */
+.reveal .tile {
+  animation: reveal 0.36s backwards;
+}
+
+.reveal .tile:nth-child(2) {
+  animation-delay: 0.18s;
+}
+
+.reveal .tile:nth-child(3) {
+  animation-delay: 0.36s;
+}
+
+.reveal .tile:nth-child(4) {
+  animation-delay: 0.54s;
+}
+
+.reveal .tile:nth-child(5) {
+  animation-delay: 0.72s;
+}
+
+@keyframes reveal {
+  0% {
+    color: var(--lcd-ink);
+    background: var(--lcd);
+    border-color: var(--lcd-ink);
+  }
+  49% {
+    transform: scaleY(0);
+    color: var(--lcd-ink);
+    background: var(--lcd);
+    border-color: var(--lcd-ink);
+  }
+  50% {
+    transform: scaleY(0);
+  }
+}
+
+/* ---- Keyboard ---- */
+
+.keyboard {
+  display: grid;
+  gap: 9px;
+}
+
+.key-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.key {
+  flex: 0 1 33px;
+  min-width: 0;
+  height: 44px;
+  padding: 0;
+  color: var(--key-ink);
+  background: var(--key);
+  border: 2px solid light-dark(#211b15, #0b0907);
+  border-radius: 7px;
+  box-shadow: 0 3px 0 light-dark(#211b15, #0b0907);
+  text-transform: uppercase;
+}
+
+.key.wide {
+  flex: 0 0 64px;
+}
+
+.key:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+.key[data-mark="correct"] {
+  color: var(--on-accent);
+  background: var(--accent);
+}
+
+.key[data-mark="present"] {
+  --dither-ink: light-dark(#211b15, #f3eee3);
+  background:
+    linear-gradient(var(--key), var(--key)) center / calc(100% - 8px) calc(100% - 8px) no-repeat,
+    var(--dither),
+    var(--key);
+}
+
+.key[data-mark="absent"] {
+  color: var(--key-off-ink);
+  background: var(--key-off);
+  border-color: #0000;
+  box-shadow: none;
+  transform: translateY(3px);
+}
+
+/* ---- Panels ---- */
+
+.panel {
+  background: var(--panel);
+  box-shadow: 4px 4px 0 var(--speck);
+}
+
+.panel-title {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 14px 7px;
+  font: inherit;
+  color: var(--paper);
+  background: var(--ink);
+}
+
+.panel-title span {
+  text-transform: capitalize;
+}
+
+.panel-body {
+  display: grid;
+  gap: 14px;
+  padding: 14px;
+}
+
+.plate {
+  --dither-ink: var(--line);
+  padding: 18px 0 22px;
+  text-align: center;
+  font: 700 40px / 1 var(--display);
+  text-transform: uppercase;
+  background: var(--dither);
+  text-shadow:
+    0 0 0 var(--panel),
+    3px 0 var(--panel),
+    -3px 0 var(--panel),
+    0 3px var(--panel),
+    0 -3px var(--panel),
+    3px 3px var(--panel),
+    -3px -3px var(--panel),
+    3px -3px var(--panel),
+    -3px 3px var(--panel);
+}
+
+.pronunciation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ipa {
+  /* The pixel font has no phonetic symbols. */
+  font:
+    20px / 1.3 system-ui,
+    sans-serif;
+}
+
+.definition {
+  padding-top: 12px;
+  border-top: 2px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.part-of-speech {
+  color: var(--muted);
+}
+
+.word-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+}
+
+.stats > div {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  border-bottom: 2px dotted var(--line);
+}
+
+.seen {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 6px 10px 10px;
+}
+
+.seen progress {
+  appearance: none;
+  width: 100%;
+  height: 16px;
+  color: var(--lcd-ink);
+  background: var(--lcd-dim);
+  border: 2px solid var(--lcd-ink);
+}
+
+.seen progress::-webkit-progress-bar {
+  background: var(--lcd-dim);
+}
+
+.seen progress::-webkit-progress-value {
+  background: var(--lcd-ink);
+}
+
+.seen progress::-moz-progress-bar {
+  background: var(--lcd-ink);
+}
+
+/* ---- How to play ---- */
+
+dialog {
+  width: min(460px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  color: var(--ink);
+  background: var(--panel);
+  border: 2px solid var(--ink);
+}
+
+dialog::backdrop {
+  background: #0b0907b3;
+}
+
+.example {
+  --tile: 42px;
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+}
+
+.example strong {
+  text-transform: uppercase;
+}
+
+/* ---- Hint strip ---- */
+
+.hints {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding-top: 12px;
+  border-top: 2px solid var(--ink);
+}
+
+kbd {
+  font: inherit;
+  padding: 0 6px;
+  margin-left: 8px;
+  color: var(--paper);
+  background: var(--ink);
+}
+
+kbd:first-child {
+  margin-left: 0;
+}
+
+/* ---- Smaller screens ---- */
+
+@media (max-width: 1060px) {
+  .frame {
+    grid-template: "intro" auto "device" auto "panels" auto "hints" auto / minmax(0, 1fr);
+  }
+
+  .device {
+    justify-self: center;
+    width: 100%;
+    max-width: 440px;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 0;
+    place-items: start center;
+  }
+
+  .frame {
+    gap: 12px;
+    padding: 8px;
+    border: 0;
+  }
+
+  .banner {
+    height: 60px;
+    background-size: 400px 88px;
+    background-position: right 60%;
+  }
+
+  .ship {
+    top: 19px;
+    width: 198px;
+    right: calc(100% - 38px - var(--progress) * (100% - 118px));
+  }
+
+  .title-row {
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  h1 {
+    width: min-content;
+    font-size: 16px;
+    letter-spacing: 0;
+  }
+
+  .actions {
+    gap: 8px;
+  }
+
+  .actions .pill {
+    white-space: nowrap;
+  }
+
+  .device {
+    padding: 12px 10px 16px;
+  }
+
+  .message {
+    margin: 8px 0 12px;
+  }
+
+  .key-row {
+    gap: 4px;
+  }
+
+  .key.wide {
+    flex-basis: 46px;
+    font-size: 11px;
+  }
+
+  .grille,
+  .keys {
+    display: none;
+  }
+
+  .panels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before {
+    /* biome-ignore lint/complexity/noImportantStyles: has to beat every rule above */
+    animation: none !important;
+    /* biome-ignore lint/complexity/noImportantStyles: has to beat every rule above */
+    transition: none !important;
+  }
+}

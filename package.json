@@ -1,47 +1,40 @@
 {
-  "homepage": "https://alnxcix.github.io/react-wordle/",
   "name": "react-wordle",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "private": true,
-  "dependencies": {
-    "@popperjs/core": "^2.11.4",
-    "@testing-library/jest-dom": "^5.16.2",
-    "@testing-library/react": "^12.1.4",
-    "@testing-library/user-event": "^13.5.0",
-    "bootstrap": "^5.1.3",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2",
-    "react-scripts": "5.0.0",
-    "react-toastify": "^8.2.0",
-    "web-vitals": "^2.1.4"
+  "type": "module",
+  "homepage": "https://alnxcix.github.io/react-wordle/",
+  "engines": {
+    "node": ">=20.19"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
+    "start": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check": "biome check . && tsc",
+    "format": "biome check --write .",
+    "words": "node scripts/fetch-words.mjs",
     "predeploy": "npm run build && cp build/index.html build/404.html",
     "deploy": "gh-pages -d build -b build"
   },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+  "dependencies": {
+    "@fontsource/departure-mono": "^6.0.3",
+    "@fontsource/silkscreen": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "gh-pages": "^6.3.0"
+    "@biomejs/biome": "^2.6.12",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "gh-pages": "^6.3.0",
+    "happy-dom": "^21.0.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^4.1.12"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "common": [
+    "apple", "above", "acute", "bread", "chief", "corny", "happy", "ideal", "count", "media",
+    "pilot", "prime", "serve", "scope", "sight", "sleep", "steam", "track", "while", "youth",
+    "beach", "brave", "brick", "brush", "cable", "candy", "chair", "chess", "clock", "cloud",
+    "crane", "dance", "dream", "eagle", "earth", "flame", "floor", "frost", "fruit", "ghost",
+    "giant", "glass", "grape", "green", "heart", "honey", "horse", "house", "jelly", "juice",
+    "knife", "laugh", "lemon", "light", "lunch", "magic", "money", "mouse", "music", "night",
+    "noise", "nurse", "ocean", "onion", "paint", "party", "pearl", "piano", "plant", "queen",
+    "quick", "radio", "river", "robot", "round", "salad", "shark", "sheep", "smile", "snake",
+    "space", "spoon", "stone", "storm", "sugar", "sweet", "table", "tiger", "toast", "tooth",
+    "tower", "train", "truck", "water", "whale", "wheel", "witch", "world", "zebra", "plane"
+  ],
+  "rare": [
+    "abash", "abhor", "adage", "aegis", "agape", "amiss", "argot", "aphid", "arbor", "askew",
+    "atoll", "augur", "avert", "bayou", "beget", "beret", "bilge", "bosky", "brine", "brood",
+    "cabal", "chyme", "cairn", "canny", "caulk", "chaff", "chasm", "civet", "coven", "cower",
+    "credo", "dirge", "dogma", "droll", "edict", "egret", "epoch", "ethos", "evoke", "ennui",
+    "feral", "fjord", "flout", "forgo", "fugue", "gaunt", "gavel", "guile", "hoary", "hovel",
+    "idiom", "imbue", "inane", "inert", "irate", "kraal", "knave", "knoll", "kudzu", "leery",
+    "lithe", "lurid", "lucid", "manse", "maxim", "mirth", "motif", "murky", "nadir", "nymph",
+    "octet", "opine", "oxbow", "parch", "pique", "plume", "proxy", "quaff", "qualm", "quell",
+    "quirk", "rebut", "ruddy", "scoff", "shard", "shirk", "sieve", "snare", "swath", "tacit",
+    "tapir", "trite", "tryst", "umbra", "usurp", "vapid", "verve", "wrath", "xylem", "zilch"
+  ]
+}
