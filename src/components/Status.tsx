@@ -1,5 +1,7 @@
 import { type Save, WORD_COUNT } from "../game";
 
+const BARS = 100;
+
 const Status = ({ save }: { save: Save }) => {
   const seen = save.seen.length;
   const winRate = save.played ? Math.round((save.won / save.played) * 100) : 0;
@@ -20,20 +22,20 @@ const Status = ({ save }: { save: Save }) => {
           </div>
         ))}
       </dl>
-      {/* One bar per word in the game, inked once that word has been seen. */}
+      {/* Fills with ink as the share of words seen grows. */}
       <svg
         aria-hidden="true"
         className="barcode"
         preserveAspectRatio="none"
-        viewBox={`0 0 ${WORD_COUNT} 1`}
+        viewBox={`0 0 ${BARS} 1`}
       >
-        {Array.from({ length: WORD_COUNT }, (_, i) => (
+        {Array.from({ length: BARS }, (_, i) => (
           <rect
             height="1"
             // biome-ignore lint/suspicious/noArrayIndexKey: bars are fixed positions
             key={i}
-            opacity={i < seen ? 1 : 0.2}
-            width={0.3 + ((i * 7) % 5) * 0.12}
+            opacity={i < (seen / WORD_COUNT) * BARS ? 1 : 0.2}
+            width={0.25 + ((i * 7) % 5) * 0.14}
             x={i}
           />
         ))}
