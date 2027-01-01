@@ -5,7 +5,7 @@ import HowToPlay from "./components/HowToPlay";
 import Keyboard from "./components/Keyboard";
 import Status from "./components/Status";
 import ThemeToggle from "./components/ThemeToggle";
-import WordFile from "./components/WordFile";
+import WordCard from "./components/WordCard";
 import {
   isFinished,
   isWon,
@@ -29,7 +29,7 @@ const App = () => {
   const [rejection, setRejection] = useState({ text: "", count: 0 });
   /** The state before the latest guess, held while its tiles are still turning. */
   const [beforeReveal, setBeforeReveal] = useState<Save | null>(null);
-  const wordFile = useRef<HTMLElement>(null);
+  const wordCard = useRef<HTMLElement>(null);
 
   // Everything outside the board reads `settled`, so nothing gives the result away early.
   const revealing = beforeReveal !== null;
@@ -40,7 +40,7 @@ const App = () => {
   const playAgain = () => {
     setSave(nextRound(save));
     setDraft("");
-    window.scrollTo(0, 0); // On phones the word file sits below the board.
+    window.scrollTo(0, 0); // On phones the definition can sit below the board.
   };
 
   const submit = () => {
@@ -93,7 +93,7 @@ const App = () => {
   }, [beforeReveal]);
 
   useEffect(() => {
-    if (finished) wordFile.current?.scrollIntoView({ block: "nearest" });
+    if (finished) wordCard.current?.scrollIntoView({ block: "nearest" });
   }, [finished]);
 
   const tries = `${save.guesses.length} ${save.guesses.length === 1 ? "try" : "tries"}`;
@@ -104,27 +104,23 @@ const App = () => {
     // Keeps mouse clicks from focusing buttons, so a later Enter submits the guess instead.
     // biome-ignore lint/a11y/noStaticElementInteractions: not a control, only guards focus
     <div
-      className="frame"
+      className="game"
       onMouseDown={(event) => {
         if ((event.target as Element).closest("button")) event.preventDefault();
       }}
     >
-      <header className="intro">
-        <Banner
-          progress={won ? 1 : settled.guesses.length / (MAX_GUESSES + 2)}
-          lost={finished && !won}
-        />
-        <div className="title-row">
-          <h1>React Wordle</h1>
-          <div className="actions">
-            <HowToPlay />
-            <ThemeToggle />
-          </div>
-        </div>
+      <Banner
+        progress={won ? 1 : settled.guesses.length / (MAX_GUESSES + 2)}
+        lost={finished && !won}
+      />
+      <header>
+        <h1>React Wordle</h1>
+        <HowToPlay />
+        <ThemeToggle />
       </header>
 
       <main className="device">
-        <div className="lcd board-lcd">
+        <div className="lcd">
           <Board
             draft={draft}
             guesses={save.guesses}
@@ -132,28 +128,18 @@ const App = () => {
             revealing={revealing}
             secret={save.secret}
           />
+          <p className="message" role="status">
+            {message}
+          </p>
         </div>
-        <p className="lcd message" role="status">
-          {message}
-        </p>
-        <Keyboard marks={keyMarks(settled.guesses, save.secret)} onPress={press} />
-        <div className="grille" aria-hidden="true" />
+        {finished ? (
+          <WordCard ref={wordCard} word={save.secret} onPlayAgain={playAgain} />
+        ) : (
+          <Keyboard marks={keyMarks(settled.guesses, save.secret)} onPress={press} />
+        )}
       </main>
 
-      <div className="panels">
-        <WordFile ref={wordFile} word={finished ? save.secret : null} onPlayAgain={playAgain} />
-        <Status save={settled} />
-      </div>
-
-      <footer className="hints">
-        <p className="keys">
-          <kbd>A-Z</kbd> Type <kbd>Enter</kbd> Submit <kbd>Backspace</kbd> Delete
-        </p>
-        <p>
-          Words from <a href="https://en.wiktionary.org/">Wiktionary</a>, some shortened (
-          <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>)
-        </p>
-      </footer>
+      <Status save={settled} />
     </div>
   );
 };

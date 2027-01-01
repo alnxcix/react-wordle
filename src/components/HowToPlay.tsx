@@ -12,14 +12,12 @@ const HowToPlay = () => {
   const dialog = useRef<HTMLDialogElement>(null);
   return (
     <>
-      <button className="pill" onClick={() => dialog.current?.showModal()} type="button">
+      <button className="link" onClick={() => dialog.current?.showModal()} type="button">
         Help
       </button>
       <dialog aria-labelledby="how-to-play" ref={dialog}>
-        <h2 className="panel-title" id="how-to-play">
-          How to play
-        </h2>
-        <div className="panel-body">
+        <div className="help">
+          <h2 id="how-to-play">How to play</h2>
           <p>Guess the secret five-letter word in six tries. After each guess the tiles change:</p>
           {EXAMPLES.map(({ word, at, mark, meaning }) => (
             <div className="example lcd" key={word}>
@@ -39,7 +37,7 @@ const HowToPlay = () => {
           ))}
           <p>When the round ends, you get the word's meaning and how to say it.</p>
           <form method="dialog">
-            <button className="pill accent" type="submit">
+            <button className="primary" type="submit">
               Got it
             </button>
           </form>

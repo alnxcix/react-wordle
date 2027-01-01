@@ -16,7 +16,7 @@ const toggleTheme = () => {
 const ThemeToggle = () => (
   <button
     aria-label="Switch between day and night mode"
-    className="pill theme-toggle"
+    className="theme-toggle"
     onClick={toggleTheme}
     type="button"
   >
