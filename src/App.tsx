@@ -74,7 +74,7 @@ const App = () => {
     const key = event.key.toLowerCase();
     if (key === "enter") {
       // A focused button or link handles Enter itself.
-      if (event.repeat || (event.target as Element).closest?.("button, a, summary")) return;
+      if (event.repeat || (event.target as Element).closest?.("button, a")) return;
     } else if (key !== "backspace" && !/^[a-z]$/.test(key)) return;
     press(key);
   });
@@ -106,7 +106,7 @@ const App = () => {
     <div
       className="frame"
       onMouseDown={(event) => {
-        if ((event.target as Element).closest("button, summary")) event.preventDefault();
+        if ((event.target as Element).closest("button")) event.preventDefault();
       }}
     >
       <header className="intro">

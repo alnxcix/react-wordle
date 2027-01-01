@@ -1,8 +1,6 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
   "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
-  "files": {
-    "includes": ["**", "!src/data/words.json", "!src/data/senses.json", "!src/data/word-list.json"]
-  },
+  "files": { "includes": ["**", "!src/data/words.json", "!src/data/word-list.json"] },
   "formatter": { "indentStyle": "space", "lineWidth": 100 }
 }

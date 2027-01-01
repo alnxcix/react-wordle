@@ -20,9 +20,9 @@ Needs Node 20.19 or newer.
 ## Changing the words
 
 1. Edit `src/data/word-list.json`. `common` holds everyday words, `rare` the unusual ones.
-2. Run `npm run words`. It looks up new words on Wiktionary and drops removed ones. The main meaning
-   and the pronunciation go to `src/data/words.json`, every meaning goes to `src/data/senses.json`.
-3. Read the new entries in `words.json`. Wiktionary's first sense is not always the one people expect, so replace the
+2. Run `npm run words`. It looks up new words on Wiktionary and writes their definition and
+   pronunciation to `src/data/words.json`, and drops removed words.
+3. Read the new entries. Wiktionary's first sense is not always the one people expect, so replace the
    text where needed. Later runs keep your edits.
 
 The game never calls Wiktionary itself, so it keeps working if Wiktionary changes or is down.
