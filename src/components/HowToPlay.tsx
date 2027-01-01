@@ -20,7 +20,7 @@ const HowToPlay = () => {
           <h2 id="how-to-play">How to play</h2>
           <p>Guess the secret five-letter word in six tries. After each guess the tiles change:</p>
           {EXAMPLES.map(({ word, at, mark, meaning }) => (
-            <div className="example lcd" key={word}>
+            <div className="example" key={word}>
               <div className="row">
                 {[...word].map((letter, i) => (
                   <Tile
@@ -37,7 +37,7 @@ const HowToPlay = () => {
           ))}
           <p>When the round ends, you get the word's meaning and how to say it.</p>
           <form method="dialog">
-            <button className="primary" type="submit">
+            <button className="sticker" type="submit">
               Got it
             </button>
           </form>

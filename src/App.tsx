@@ -104,42 +104,41 @@ const App = () => {
     // Keeps mouse clicks from focusing buttons, so a later Enter submits the guess instead.
     // biome-ignore lint/a11y/noStaticElementInteractions: not a control, only guards focus
     <div
-      className="game"
+      className="slip"
       onMouseDown={(event) => {
         if ((event.target as Element).closest("button")) event.preventDefault();
       }}
     >
-      <Banner
-        progress={won ? 1 : settled.guesses.length / (MAX_GUESSES + 2)}
-        lost={finished && !won}
-      />
-      <header>
-        <h1>React Wordle</h1>
-        <HowToPlay />
-        <ThemeToggle />
-      </header>
+      <main className="sheet">
+        <header>
+          <h1>React Wordle</h1>
+          <HowToPlay />
+          <ThemeToggle />
+        </header>
+        <Banner
+          progress={won ? 1 : settled.guesses.length / (MAX_GUESSES + 2)}
+          lost={finished && !won}
+        />
+        <p className="message" role="status">
+          {message}
+        </p>
+        <Board
+          draft={draft}
+          guesses={save.guesses}
+          rejections={rejection.count}
+          revealing={revealing}
+          secret={save.secret}
+        />
+      </main>
 
-      <main className="device">
-        <div className="lcd">
-          <Board
-            draft={draft}
-            guesses={save.guesses}
-            rejections={rejection.count}
-            revealing={revealing}
-            secret={save.secret}
-          />
-          <p className="message" role="status">
-            {message}
-          </p>
-        </div>
+      <div className="stub">
         {finished ? (
           <WordCard ref={wordCard} word={save.secret} onPlayAgain={playAgain} />
         ) : (
           <Keyboard marks={keyMarks(settled.guesses, save.secret)} onPress={press} />
         )}
-      </main>
-
-      <Status save={settled} />
+        <Status save={settled} />
+      </div>
     </div>
   );
 };

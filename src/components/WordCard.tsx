@@ -16,7 +16,7 @@ const WordCard = ({ ref, word, onPlayAgain }: Props) => {
   if (!entry) return null;
   return (
     <section className="word-card" aria-labelledby="word" ref={ref}>
-      <div className="split">
+      <div className="word-row">
         <h2 id="word">{word}</h2>
         <span className="ipa">{entry.ipa}</span>
         {"speechSynthesis" in window && (
@@ -25,22 +25,21 @@ const WordCard = ({ ref, word, onPlayAgain }: Props) => {
           </button>
         )}
       </div>
-      <p>
-        <span className="muted">
-          {entry.partOfSpeech}, {entry.tier}.
-        </span>{" "}
-        {entry.definition}
+      <p className="kind">
+        {entry.partOfSpeech} / {entry.tier}
       </p>
-      <div className="split">
-        <button className="primary" onClick={onPlayAgain} type="button">
+      <p className="definition">{entry.definition}</p>
+      <div className="word-row">
+        <p className="source">
+          <a href={`https://en.wiktionary.org/wiki/${word}#English`}>More on Wiktionary</a>
+          <small>
+            Text adapted, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+          </small>
+        </p>
+        <button className="sticker" onClick={onPlayAgain} type="button">
           Play again
         </button>
-        <a href={`https://en.wiktionary.org/wiki/${word}#English`}>More on Wiktionary</a>
       </div>
-      <p className="muted credit">
-        Adapted from Wiktionary,{" "}
-        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
-      </p>
     </section>
   );
 };

@@ -33,5 +33,5 @@ The game never calls Wiktionary itself, so it keeps working if Wiktionary change
   [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Some definitions are shortened.
 - Accepted guesses: [tabatkins/wordle-list](https://github.com/tabatkins/wordle-list), MIT
   (see `src/data/guesses.LICENSE`).
-- Fonts: [Departure Mono](https://departuremono.com/) and
-  [Silkscreen](https://fonts.google.com/specimen/Silkscreen), SIL Open Font License.
+- Fonts: [JetBrains Mono](https://www.jetbrains.com/lp/mono/) and
+  [Nanum Pen Script](https://fonts.google.com/specimen/Nanum+Pen+Script), SIL Open Font License.
