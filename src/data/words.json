@@ -1499,6 +1499,1506 @@
     "definition": "A recorded sequence of images displayed on a screen at a rate sufficiently fast to create the appearance of motion; a film; a video.",
     "tier": "common"
   },
+  "agent": {
+    "ipa": "/ˈeɪ̯d͡ʒənt/",
+    "partOfSpeech": "noun",
+    "definition": "One who acts for, or in the place of, another, by that person's authority.",
+    "tier": "common"
+  },
+  "alert": {
+    "ipa": "/əˈlɝt/",
+    "partOfSpeech": "adjective",
+    "definition": "Attentive; awake; on guard.",
+    "tier": "common"
+  },
+  "amber": {
+    "ipa": "/ˈæm.bə/",
+    "partOfSpeech": "noun",
+    "definition": "A hard, generally yellow to brown translucent or transparent fossil resin from extinct coniferous trees of the pine genus, used for jewellery and decoration.",
+    "tier": "common"
+  },
+  "audio": {
+    "ipa": "/ˈɔ.di.oʊ/",
+    "partOfSpeech": "adjective",
+    "definition": "Focused on audible sound, as opposed to sight.",
+    "tier": "common"
+  },
+  "basin": {
+    "ipa": "/ˈbeɪsɪn/",
+    "partOfSpeech": "noun",
+    "definition": "A wide bowl for washing, sometimes affixed to a wall.",
+    "tier": "common"
+  },
+  "batch": {
+    "ipa": "/bæt͡ʃ/",
+    "partOfSpeech": "noun",
+    "definition": "A quantity of anything produced at one operation.",
+    "tier": "common"
+  },
+  "beast": {
+    "ipa": "/biːst/",
+    "partOfSpeech": "noun",
+    "definition": "A monstrously unusual and dangerous animal.",
+    "tier": "common"
+  },
+  "bison": {
+    "ipa": "/ˈbaɪ̯sən/",
+    "partOfSpeech": "noun",
+    "definition": "A large, wild bovid of the genus Bison.",
+    "tier": "common"
+  },
+  "boast": {
+    "ipa": "/boʊst/",
+    "partOfSpeech": "noun",
+    "definition": "A brag; ostentatious positive appraisal of oneself.",
+    "tier": "common"
+  },
+  "boxer": {
+    "ipa": "/ˈbɑksɚ/",
+    "partOfSpeech": "noun",
+    "definition": "A participant in a boxing match: a fighter who boxes.",
+    "tier": "common"
+  },
+  "broth": {
+    "ipa": "/bɹɔθ/",
+    "partOfSpeech": "noun",
+    "definition": "Water in which food (meat, vegetable, etc.) has been boiled.",
+    "tier": "common"
+  },
+  "bunny": {
+    "ipa": "/ˈbʌni/",
+    "partOfSpeech": "noun",
+    "definition": "A rabbit, especially a juvenile one.",
+    "tier": "common"
+  },
+  "buyer": {
+    "ipa": "/ˈbaɪ.əɹ/",
+    "partOfSpeech": "noun",
+    "definition": "A person who makes one or more purchases.",
+    "tier": "common"
+  },
+  "chase": {
+    "ipa": "/t͡ʃeɪs/",
+    "partOfSpeech": "noun",
+    "definition": "The act of one who chases another; a pursuit.",
+    "tier": "common"
+  },
+  "cheat": {
+    "ipa": "/ˈt͡ʃiːt/",
+    "partOfSpeech": "verb",
+    "definition": "To violate rules in order to gain, or attempt to gain, advantage from a situation.",
+    "tier": "common"
+  },
+  "check": {
+    "ipa": "/t͡ʃɛk/",
+    "partOfSpeech": "noun",
+    "definition": "An inspection or examination.",
+    "tier": "common"
+  },
+  "chord": {
+    "ipa": "/kɔɹd/",
+    "partOfSpeech": "noun",
+    "definition": "A harmonic set of three or more notes that is heard as if sounding simultaneously.",
+    "tier": "common"
+  },
+  "civil": {
+    "ipa": "/ˈsɪvəl/",
+    "partOfSpeech": "adjective",
+    "definition": "Having to do with people and government office as opposed to the military or religion.",
+    "tier": "common"
+  },
+  "class": {
+    "ipa": "/klæs/",
+    "partOfSpeech": "noun",
+    "definition": "A group, collection, category or set sharing characteristics or attributes.",
+    "tier": "common"
+  },
+  "click": {
+    "ipa": "/klɪk/",
+    "partOfSpeech": "noun",
+    "definition": "A brief, sharp, not particularly loud, relatively high-pitched sound produced by the impact of something small and hard against something hard.",
+    "tier": "common"
+  },
+  "close": {
+    "ipa": "/ˈkloʊ̯z/",
+    "partOfSpeech": "verb",
+    "definition": "To remove or block an opening, gap or passage through.",
+    "tier": "common"
+  },
+  "crack": {
+    "ipa": "/kɹæk/",
+    "partOfSpeech": "noun",
+    "definition": "A thin and usually jagged space opened in a previously solid material.",
+    "tier": "common"
+  },
+  "crawl": {
+    "ipa": "/kɹɔl/",
+    "partOfSpeech": "verb",
+    "definition": "To move by dragging one's body along or close to a surface, like a worm or insect, or on one's hands and knees, like a human baby.",
+    "tier": "common"
+  },
+  "creek": {
+    "ipa": "/ˈkɹiːk/",
+    "partOfSpeech": "noun",
+    "definition": "A stream of water, typically a stream of freshwater smaller than a river.",
+    "tier": "common"
+  },
+  "crisp": {
+    "ipa": "/kɹɪsp/",
+    "partOfSpeech": "adjective",
+    "definition": "Having a consistency which is hard yet brittle, and in a condition to break with a sharp fracture.",
+    "tier": "common"
+  },
+  "crowd": {
+    "ipa": "/ˈkɹaʊ̯d/",
+    "partOfSpeech": "noun",
+    "definition": "A group of people congregated or collected into a close body, usually without order.",
+    "tier": "common"
+  },
+  "crush": {
+    "ipa": "/kɹʌʃ/",
+    "partOfSpeech": "noun",
+    "definition": "An infatuation with somebody one is not dating.",
+    "tier": "common"
+  },
+  "daily": {
+    "ipa": "/ˈdeɪli/",
+    "partOfSpeech": "adjective",
+    "definition": "That occurs or attends every day, or at least every working day.",
+    "tier": "common"
+  },
+  "death": {
+    "ipa": "/dɛθ/",
+    "partOfSpeech": "noun",
+    "definition": "The cessation of life and all associated processes; the end of an organism's existence.",
+    "tier": "common"
+  },
+  "delay": {
+    "ipa": "/dɪˈleɪ/",
+    "partOfSpeech": "noun",
+    "definition": "A period of time before an event occurs; the act of delaying; procrastination; lingering inactivity.",
+    "tier": "common"
+  },
+  "dirty": {
+    "ipa": "/ˈdɝti/",
+    "partOfSpeech": "adjective",
+    "definition": "Unclean; covered with or containing unpleasant substances such as dirt or grime.",
+    "tier": "common"
+  },
+  "donor": {
+    "ipa": "/ˈdoʊnɚ/",
+    "partOfSpeech": "noun",
+    "definition": "One who makes a donation.",
+    "tier": "common"
+  },
+  "doubt": {
+    "ipa": "/daʊt/",
+    "partOfSpeech": "verb",
+    "definition": "To consider questionable or unlikely; to hesitate to believe; to lack confidence in; to question.",
+    "tier": "common"
+  },
+  "drain": {
+    "ipa": "/dɹeɪn/",
+    "partOfSpeech": "noun",
+    "definition": "A conduit allowing liquid to flow out of an otherwise contained volume.",
+    "tier": "common"
+  },
+  "drift": {
+    "ipa": "/dɹɪft/",
+    "partOfSpeech": "verb",
+    "definition": "To move slowly, especially pushed by currents of water, air, etc.",
+    "tier": "common"
+  },
+  "dryer": {
+    "ipa": "/ˈdɹaɪɚ/",
+    "partOfSpeech": "noun",
+    "definition": "One who, or that which, dries; any device or facility employed to remove water or humidity.",
+    "tier": "common"
+  },
+  "dwarf": {
+    "ipa": "/dwɔɹf/",
+    "partOfSpeech": "noun",
+    "definition": "Any member of a race of beings from folklore, usually depicted as having some sort of supernatural powers.",
+    "tier": "common"
+  },
+  "early": {
+    "ipa": "/ˈɝli/",
+    "partOfSpeech": "adjective",
+    "definition": "At a time in advance of the usual or expected event.",
+    "tier": "common"
+  },
+  "easel": {
+    "ipa": "/ˈi.zəl/",
+    "partOfSpeech": "noun",
+    "definition": "An upright frame, typically on three legs, for displaying or supporting something, such as an artist's canvas.",
+    "tier": "common"
+  },
+  "elder": {
+    "ipa": "/ˈɛldɚ/",
+    "partOfSpeech": "adjective",
+    "definition": "Older, greater than another in age or seniority.",
+    "tier": "common"
+  },
+  "email": {
+    "ipa": "/ˈiˌmeɪl/",
+    "partOfSpeech": "noun",
+    "definition": "A system for transmitting and receiving messages and data by means of a computer network, primarily the Internet.",
+    "tier": "common"
+  },
+  "entry": {
+    "ipa": "/ˈɛntɹi/",
+    "partOfSpeech": "noun",
+    "definition": "The act of entering.",
+    "tier": "common"
+  },
+  "essay": {
+    "ipa": "/ˈɛs.eɪ/",
+    "partOfSpeech": "noun",
+    "definition": "A written composition of moderate length, exploring a particular issue or subject.",
+    "tier": "common"
+  },
+  "extra": {
+    "ipa": "/ˈɛkstɹə/",
+    "partOfSpeech": "adjective",
+    "definition": "Beyond what is due, usual, expected, or necessary; extraneous; additional; supernumerary.",
+    "tier": "common"
+  },
+  "false": {
+    "ipa": "/fɔls/",
+    "partOfSpeech": "adjective",
+    "definition": "Untrue, not factual, factually incorrect.",
+    "tier": "common"
+  },
+  "favor": {
+    "ipa": "/ˈfeɪ.vɚ/",
+    "partOfSpeech": "noun",
+    "definition": "A kind or helpful deed; an instance of voluntarily assisting (someone).",
+    "tier": "common"
+  },
+  "fiber": {
+    "ipa": "/ˈfaɪ.bɚ/",
+    "partOfSpeech": "noun",
+    "definition": "A single elongated piece of a given material, roughly round in cross-section, often twisted with other fibers to form thread.",
+    "tier": "common"
+  },
+  "final": {
+    "ipa": "/ˈfaɪn(ə)l/",
+    "partOfSpeech": "adjective",
+    "definition": "Last; ultimate.",
+    "tier": "common"
+  },
+  "first": {
+    "ipa": "/fɚst/",
+    "partOfSpeech": "adjective",
+    "definition": "Preceding all others of a series or kind; the ordinal of one; earliest.",
+    "tier": "common"
+  },
+  "flare": {
+    "ipa": "/flɛɚ̯/",
+    "partOfSpeech": "noun",
+    "definition": "A sudden bright light.",
+    "tier": "common"
+  },
+  "flesh": {
+    "ipa": "/flɛʃ/",
+    "partOfSpeech": "noun",
+    "definition": "The soft tissue of the body, especially muscle and fat.",
+    "tier": "common"
+  },
+  "flock": {
+    "ipa": "/flɑk/",
+    "partOfSpeech": "noun",
+    "definition": "A number of birds together in a group, such as those gathered together for the purpose of migration.",
+    "tier": "common"
+  },
+  "flood": {
+    "ipa": "/flʌd/",
+    "partOfSpeech": "noun",
+    "definition": "An overflow of a large amount of water (usually disastrous) from a lake or other body of water due to excessive rainfall or other input of water.",
+    "tier": "common"
+  },
+  "foggy": {
+    "ipa": "/ˈfɒɡi/",
+    "partOfSpeech": "adjective",
+    "definition": "Obscured by mist or fog; unclear; hazy.",
+    "tier": "common"
+  },
+  "forum": {
+    "ipa": "/ˈfɔɹəm/",
+    "partOfSpeech": "noun",
+    "definition": "A place for discussion.",
+    "tier": "common"
+  },
+  "fudge": {
+    "ipa": "/fʌd͡ʒ/",
+    "partOfSpeech": "noun",
+    "definition": "A type of very sweet candy or confection, usually made from sugar, butter, and milk or cream.",
+    "tier": "common"
+  },
+  "genie": {
+    "ipa": "/ˈd͡ʒiː.ni/",
+    "partOfSpeech": "noun",
+    "definition": "A jinn, a being descended from the jann, normally invisible to the human eye, but who may also appear in animal or human form.",
+    "tier": "common"
+  },
+  "genre": {
+    "ipa": "/ˈ(d)ʒɑnɹə/",
+    "partOfSpeech": "noun",
+    "definition": "A kind; a stylistic category or sort, especially of literature or other artworks.",
+    "tier": "common"
+  },
+  "gloom": {
+    "ipa": "/ɡlum/",
+    "partOfSpeech": "noun",
+    "definition": "Darkness, dimness, or obscurity.",
+    "tier": "common"
+  },
+  "goose": {
+    "ipa": "/ɡus/",
+    "partOfSpeech": "noun",
+    "definition": "Any of various grazing waterfowl of the family Anatidae, which have feathers and webbed feet and are capable of flying, swimming, and walking on land.",
+    "tier": "common"
+  },
+  "grade": {
+    "ipa": "/ɡɹeɪd/",
+    "partOfSpeech": "noun",
+    "definition": "A degree or level of something; a position within a scale; a degree of quality.",
+    "tier": "common"
+  },
+  "grand": {
+    "ipa": "/ˈɡɹænd/",
+    "partOfSpeech": "adjective",
+    "definition": "Great in size, and fine or imposing in appearance or impression; illustrious, dignified, magnificent.",
+    "tier": "common"
+  },
+  "grant": {
+    "ipa": "/ɡɹænt/",
+    "partOfSpeech": "verb",
+    "definition": "To give (permission or wish).",
+    "tier": "common"
+  },
+  "grave": {
+    "ipa": "/ɡɹeɪv/",
+    "partOfSpeech": "noun",
+    "definition": "An excavation in the earth as a place of burial.",
+    "tier": "common"
+  },
+  "great": {
+    "ipa": "/ˈɡɹeɪt/",
+    "partOfSpeech": "adjective",
+    "definition": "Very good; excellent; wonderful; fantastic.",
+    "tier": "common"
+  },
+  "greet": {
+    "ipa": "/ɡɹiːt/",
+    "partOfSpeech": "verb",
+    "definition": "To welcome in a friendly manner, either in person or through another means such as writing.",
+    "tier": "common"
+  },
+  "groom": {
+    "ipa": "/ɡɹum/",
+    "partOfSpeech": "noun",
+    "definition": "A man who is about to marry.",
+    "tier": "common"
+  },
+  "group": {
+    "ipa": "/ɡɹup/",
+    "partOfSpeech": "noun",
+    "definition": "A number of things or persons being in some relation to one another.",
+    "tier": "common"
+  },
+  "guess": {
+    "ipa": "/ɡɛs/",
+    "partOfSpeech": "verb",
+    "definition": "To reach a partly (or totally) unconfirmed conclusion; to engage in conjecture; to speculate.",
+    "tier": "common"
+  },
+  "handy": {
+    "ipa": "/ˈhæn.di/",
+    "partOfSpeech": "adjective",
+    "definition": "Easy to use, useful.",
+    "tier": "common"
+  },
+  "hatch": {
+    "ipa": "/hæt͡ʃ/",
+    "partOfSpeech": "verb",
+    "definition": "To emerge from an egg.",
+    "tier": "common"
+  },
+  "heavy": {
+    "ipa": "/ˈhɛvi/",
+    "partOfSpeech": "adjective",
+    "definition": "Having great weight.",
+    "tier": "common"
+  },
+  "hinge": {
+    "ipa": "/ˈhɪnd͡ʒ/",
+    "partOfSpeech": "noun",
+    "definition": "A jointed or flexible device that allows the pivoting of a door etc.",
+    "tier": "common"
+  },
+  "hobby": {
+    "ipa": "/ˈhɑ.bi/",
+    "partOfSpeech": "noun",
+    "definition": "An activity that one enjoys doing in one's spare time.",
+    "tier": "common"
+  },
+  "human": {
+    "ipa": "/ˈhjuː.mən/",
+    "partOfSpeech": "adjective",
+    "definition": "Of or belonging to the species Homo sapiens or its closest relatives.",
+    "tier": "common"
+  },
+  "husky": {
+    "ipa": "/ˈhʌs.ki/",
+    "partOfSpeech": "adjective",
+    "definition": "Of a voice, hoarse and rough-sounding; throaty.",
+    "tier": "common"
+  },
+  "icing": {
+    "ipa": "/ˈaɪsɪŋ/",
+    "partOfSpeech": "noun",
+    "definition": "A sweet, often creamy and thick glaze made primarily of sugar, often enriched with ingredients like butter, egg whites, or flavorings, typically used for baked goods.",
+    "tier": "common"
+  },
+  "index": {
+    "ipa": "/ˈɪndɛks/",
+    "partOfSpeech": "noun",
+    "definition": "An alphabetical listing of items and their location.",
+    "tier": "common"
+  },
+  "jeans": {
+    "ipa": "/d͡ʒiːnz/",
+    "partOfSpeech": "noun",
+    "definition": "A pair of trousers made from denim cotton.",
+    "tier": "common"
+  },
+  "juicy": {
+    "ipa": "/ˈd͡ʒuːsi/",
+    "partOfSpeech": "adjective",
+    "definition": "Having lots of juice.",
+    "tier": "common"
+  },
+  "kiosk": {
+    "ipa": "/ˈkiˌɑsk/",
+    "partOfSpeech": "noun",
+    "definition": "A small enclosed structure, often freestanding, open on one side or with a window, used as a booth to sell newspapers, cigarettes, etc.",
+    "tier": "common"
+  },
+  "knock": {
+    "ipa": "/nɑk/",
+    "partOfSpeech": "noun",
+    "definition": "An abrupt rapping sound, as from an impact of a hard object against wood.",
+    "tier": "common"
+  },
+  "large": {
+    "ipa": "/lɑɹd͡ʒ/",
+    "partOfSpeech": "adjective",
+    "definition": "Of considerable or relatively great size or extent.",
+    "tier": "common"
+  },
+  "learn": {
+    "ipa": "/lɝn/",
+    "partOfSpeech": "verb",
+    "definition": "To acquire, or attempt to acquire knowledge or an ability to do something.",
+    "tier": "common"
+  },
+  "legal": {
+    "ipa": "/ˈli.ɡəl/",
+    "partOfSpeech": "adjective",
+    "definition": "Relating to the law or to lawyers.",
+    "tier": "common"
+  },
+  "level": {
+    "ipa": "/ˈlɛvəl/",
+    "partOfSpeech": "adjective",
+    "definition": "The same height at all places; parallel to a flat ground.",
+    "tier": "common"
+  },
+  "lilac": {
+    "ipa": "/ˈlaɪlək/",
+    "partOfSpeech": "noun",
+    "definition": "A large shrub of the genus Syringa, especially Syringa vulgaris, bearing white, pale-pink, or purple flowers.",
+    "tier": "common"
+  },
+  "linen": {
+    "ipa": "/ˈlɪnɪn/",
+    "partOfSpeech": "noun",
+    "definition": "Thread or cloth made from flax fiber.",
+    "tier": "common"
+  },
+  "llama": {
+    "ipa": "/ˈlɑmə/",
+    "partOfSpeech": "noun",
+    "definition": "A South American mammal of the camel family, Lama glama, used as a domestic beast of burden and a source of wool and meat.",
+    "tier": "common"
+  },
+  "local": {
+    "ipa": "/ˈloʊ.kl̩/",
+    "partOfSpeech": "adjective",
+    "definition": "From or in a nearby location.",
+    "tier": "common"
+  },
+  "lodge": {
+    "ipa": "/lɑd͡ʒ/",
+    "partOfSpeech": "noun",
+    "definition": "A building for recreational use such as a hunting lodge or a summer cabin.",
+    "tier": "common"
+  },
+  "lotus": {
+    "ipa": "/ˈloʊtəs/",
+    "partOfSpeech": "noun",
+    "definition": "Any member of the genus Nelumbo of aquatic plants in the family Nelumbonaceae.",
+    "tier": "common"
+  },
+  "lucky": {
+    "ipa": "/ˈlʌki/",
+    "partOfSpeech": "adjective",
+    "definition": "Favoured by luck; fortunate; having good success or good fortune.",
+    "tier": "common"
+  },
+  "lyric": {
+    "ipa": "/ˈlɪɹɪk/",
+    "partOfSpeech": "noun",
+    "definition": "The words of a song or other vocal music.",
+    "tier": "common"
+  },
+  "mango": {
+    "ipa": "/ˈmæŋɡoʊ/",
+    "partOfSpeech": "noun",
+    "definition": "Any of species Mangifera indica of tropical Asian fruit trees, or its fruit.",
+    "tier": "common"
+  },
+  "march": {
+    "ipa": "/mɑɹt͡ʃ/",
+    "partOfSpeech": "noun",
+    "definition": "A formal, rhythmic way of walking, used especially by soldiers, by bands, and in ceremonies.",
+    "tier": "common"
+  },
+  "mayor": {
+    "ipa": "/ˈmeɪ̯.ɚ/",
+    "partOfSpeech": "noun",
+    "definition": "The chief executive of the municipal government of a city, borough, etc.",
+    "tier": "common"
+  },
+  "mercy": {
+    "ipa": "/ˈmɝsi/",
+    "partOfSpeech": "noun",
+    "definition": "Relenting; forbearance to cause or allow harm to another.",
+    "tier": "common"
+  },
+  "meter": {
+    "ipa": "/ˈmitəɹ/",
+    "partOfSpeech": "noun",
+    "definition": "A device that measures things.",
+    "tier": "common"
+  },
+  "moist": {
+    "ipa": "/mɔɪst/",
+    "partOfSpeech": "adjective",
+    "definition": "Characterized by the presence of moisture; not dry; slightly wet; damp.",
+    "tier": "common"
+  },
+  "month": {
+    "ipa": "/mʌnθ/",
+    "partOfSpeech": "noun",
+    "definition": "A period into which a year is divided, historically based on the phases of the moon.",
+    "tier": "common"
+  },
+  "motel": {
+    "ipa": "/moʊˈtɛl/",
+    "partOfSpeech": "noun",
+    "definition": "A type of hotel or lodging establishment, often located near a major highway, which typically features a series of rooms whose entrances are immediately adjacent to a parking lot.",
+    "tier": "common"
+  },
+  "mouth": {
+    "ipa": "/maʊθ/",
+    "partOfSpeech": "noun",
+    "definition": "The front opening of an animal through which food is ingested.",
+    "tier": "common"
+  },
+  "mummy": {
+    "ipa": "/ˈmʌm.i/",
+    "partOfSpeech": "noun",
+    "definition": "An embalmed human or non-human animal corpse wrapped in linen bandages for burial, especially as practised by the ancient Egyptians and some Native American tribes.",
+    "tier": "common"
+  },
+  "nacho": {
+    "ipa": "/ˈnɑt͡ʃoʊ/",
+    "partOfSpeech": "noun",
+    "definition": "A single tortilla chip from a dish of nachos.",
+    "tier": "common"
+  },
+  "ninja": {
+    "ipa": "/ˈnɪnd͡ʒə/",
+    "partOfSpeech": "noun",
+    "definition": "One trained in ninjutsu, especially one used for espionage, assassination, and other tasks requiring stealth during Japan's shogunate period.",
+    "tier": "common"
+  },
+  "novel": {
+    "ipa": "/ˈnɑvəl/",
+    "partOfSpeech": "noun",
+    "definition": "A work of prose fiction, longer than a novella.",
+    "tier": "common"
+  },
+  "olive": {
+    "ipa": "/ˈɑ.lɪv/",
+    "partOfSpeech": "noun",
+    "definition": "A tree of species Olea europaea cultivated since ancient times in the Mediterranean for its fruit and the oil obtained from it.",
+    "tier": "common"
+  },
+  "orbit": {
+    "ipa": "/ˈɔɹ.bɪt/",
+    "partOfSpeech": "noun",
+    "definition": "The curved path of one object around a point or another body.",
+    "tier": "common"
+  },
+  "order": {
+    "ipa": "/ˈoɹ.dɚ/",
+    "partOfSpeech": "noun",
+    "definition": "Arrangement, disposition, or sequence.",
+    "tier": "common"
+  },
+  "otter": {
+    "ipa": "/ˈɑtɚ/",
+    "partOfSpeech": "noun",
+    "definition": "An aquatic or marine carnivorous mammal in the subfamily Lutrinae.",
+    "tier": "common"
+  },
+  "panda": {
+    "ipa": "/ˈpændə/",
+    "partOfSpeech": "noun",
+    "definition": "The giant panda (Ailuropoda melanoleuca).",
+    "tier": "common"
+  },
+  "panic": {
+    "ipa": "/ˈpænɪk/",
+    "partOfSpeech": "noun",
+    "definition": "Overwhelming fear or fright, often affecting groups of people or animals.",
+    "tier": "common"
+  },
+  "paper": {
+    "ipa": "/ˈpeɪ̯.pəɹ/",
+    "partOfSpeech": "noun",
+    "definition": "A sheet material typically used for writing on or printing on (or as a non-waterproof container), usually made by draining cellulose fibres from a suspension in water.",
+    "tier": "common"
+  },
+  "pasta": {
+    "ipa": "/ˈpɑ.stə/",
+    "partOfSpeech": "noun",
+    "definition": "Dough made from wheat and water and sometimes mixed with egg and formed into various shapes; often sold in dried form and typically boiled for eating.",
+    "tier": "common"
+  },
+  "patch": {
+    "ipa": "/pæt͡ʃ/",
+    "partOfSpeech": "noun",
+    "definition": "A piece of cloth, or other suitable material, sewed or otherwise fixed upon a garment to repair or strengthen it, especially upon an old garment to cover a hole.",
+    "tier": "common"
+  },
+  "peace": {
+    "ipa": "/ˈpis/",
+    "partOfSpeech": "noun",
+    "definition": "A state of tranquility, quiet, and harmony.",
+    "tier": "common"
+  },
+  "pedal": {
+    "ipa": "/ˈpɛdəl/",
+    "partOfSpeech": "noun",
+    "definition": "A lever operated by one's foot that is used to control or power a machine or mechanism, such as a bicycle or piano.",
+    "tier": "common"
+  },
+  "penny": {
+    "ipa": "/ˈpɛni/",
+    "partOfSpeech": "noun",
+    "definition": "In the United Kingdom and Ireland and many other countries, a unit of currency or a copper coin.",
+    "tier": "common"
+  },
+  "photo": {
+    "ipa": "/ˈfoʊ̯.toʊ̯/",
+    "partOfSpeech": "noun",
+    "definition": "A photograph.",
+    "tier": "common"
+  },
+  "pitch": {
+    "ipa": "/pɪt͡ʃ/",
+    "partOfSpeech": "noun",
+    "definition": "A sticky, gummy substance secreted by trees; tree sap.",
+    "tier": "common"
+  },
+  "pizza": {
+    "ipa": "/ˈpi.tsə/",
+    "partOfSpeech": "noun",
+    "definition": "A baked Italian dish of a thinly rolled bread crust typically topped before baking with tomato sauce, cheese, and other ingredients such as meat or vegetables.",
+    "tier": "common"
+  },
+  "plate": {
+    "ipa": "/ˈpleɪ̯t/",
+    "partOfSpeech": "noun",
+    "definition": "A slightly curved but almost flat dish from which food is served or eaten.",
+    "tier": "common"
+  },
+  "plaza": {
+    "ipa": "/ˈplɑzə/",
+    "partOfSpeech": "noun",
+    "definition": "A town's public square.",
+    "tier": "common"
+  },
+  "polar": {
+    "ipa": "/ˈpoʊlɚ/",
+    "partOfSpeech": "adjective",
+    "definition": "Of, relating to, measured from, or referred to a geographic pole (the North Pole or South Pole); within the Arctic or Antarctic circles.",
+    "tier": "common"
+  },
+  "pound": {
+    "ipa": "/ˈpaʊ̯nd/",
+    "partOfSpeech": "noun",
+    "definition": "A unit of weight in various measurement systems.",
+    "tier": "common"
+  },
+  "press": {
+    "ipa": "/pɹɛs/",
+    "partOfSpeech": "verb",
+    "definition": "To exert weight or force against, to act upon with force or weight; to exert pressure upon.",
+    "tier": "common"
+  },
+  "pride": {
+    "ipa": "/pɹaɪd/",
+    "partOfSpeech": "noun",
+    "definition": "The quality or state of being proud.",
+    "tier": "common"
+  },
+  "print": {
+    "ipa": "/pɹɪnt/",
+    "partOfSpeech": "verb",
+    "definition": "To produce one or more copies of a text or image on a surface, especially by machine.",
+    "tier": "common"
+  },
+  "proof": {
+    "ipa": "/pɹuːf/",
+    "partOfSpeech": "noun",
+    "definition": "The degree of evidence which convinces the mind of any truth or fact, and produces belief.",
+    "tier": "common"
+  },
+  "pulse": {
+    "ipa": "/pʌls/",
+    "partOfSpeech": "noun",
+    "definition": "A normally regular beat felt when arteries near the skin (for example, at the neck or wrist) are depressed, caused by the heart pumping blood through them.",
+    "tier": "common"
+  },
+  "pupil": {
+    "ipa": "/ˈpjuːpəl/",
+    "partOfSpeech": "noun",
+    "definition": "A learner at a school under the supervision of a teacher.",
+    "tier": "common"
+  },
+  "purse": {
+    "ipa": "/pɚs/",
+    "partOfSpeech": "noun",
+    "definition": "A small bag for carrying money.",
+    "tier": "common"
+  },
+  "quest": {
+    "ipa": "/kwɛst/",
+    "partOfSpeech": "noun",
+    "definition": "A journey or effort in pursuit of a goal (often lengthy, ambitious, or fervent); a mission.",
+    "tier": "common"
+  },
+  "quiet": {
+    "ipa": "/ˈkwaɪ̯.ət/",
+    "partOfSpeech": "adjective",
+    "definition": "With little or no sound; free of disturbing noise.",
+    "tier": "common"
+  },
+  "quote": {
+    "ipa": "/kwoʊt/",
+    "partOfSpeech": "noun",
+    "definition": "A statement attributed to a person; a quotation.",
+    "tier": "common"
+  },
+  "razor": {
+    "ipa": "/ˈɹeɪzɚ/",
+    "partOfSpeech": "noun",
+    "definition": "A cutting instrument with one or more sharp blades, designed primarily to remove hair by shaving it close to the skin.",
+    "tier": "common"
+  },
+  "rider": {
+    "ipa": "/ˈɹaɪ̯.dɚ/",
+    "partOfSpeech": "noun",
+    "definition": "A mounted person.",
+    "tier": "common"
+  },
+  "right": {
+    "ipa": "/ɹaɪt/",
+    "partOfSpeech": "adjective",
+    "definition": "Complying with justice, correctness, or reason; correct, just, true.",
+    "tier": "common"
+  },
+  "roast": {
+    "ipa": "/ɹoʊst/",
+    "partOfSpeech": "verb",
+    "definition": "To cook food by heating in an oven or over a fire without covering, resulting in a crisp, possibly even slightly charred appearance.",
+    "tier": "common"
+  },
+  "rough": {
+    "ipa": "/ɹʌf/",
+    "partOfSpeech": "adjective",
+    "definition": "Not smooth; uneven.",
+    "tier": "common"
+  },
+  "royal": {
+    "ipa": "/ˈɹɔ.jəl/",
+    "partOfSpeech": "adjective",
+    "definition": "Of or relating to a monarch or his (or her) family.",
+    "tier": "common"
+  },
+  "rugby": {
+    "ipa": "/ˈɹʌɡbi/",
+    "partOfSpeech": "noun",
+    "definition": "A form of football in which players can hold or kick an ovoid ball.",
+    "tier": "common"
+  },
+  "salsa": {
+    "ipa": "/ˈsɑl.sə/",
+    "partOfSpeech": "noun",
+    "definition": "A spicy tomato sauce of Mexican origin, often including onions and hot peppers.",
+    "tier": "common"
+  },
+  "sauna": {
+    "ipa": "/ˈsɔː.nə/",
+    "partOfSpeech": "noun",
+    "definition": "A room or a house designed for heat sessions.",
+    "tier": "common"
+  },
+  "scarf": {
+    "ipa": "/skɑɹf/",
+    "partOfSpeech": "noun",
+    "definition": "A long, often knitted, garment worn around the neck.",
+    "tier": "common"
+  },
+  "scent": {
+    "ipa": "/sɛnt/",
+    "partOfSpeech": "noun",
+    "definition": "A distinctive smell.",
+    "tier": "common"
+  },
+  "score": {
+    "ipa": "/skoɹ/",
+    "partOfSpeech": "noun",
+    "definition": "The total number of goals, points, runs, etc. earned by a participant or team in a game.",
+    "tier": "common"
+  },
+  "screw": {
+    "ipa": "/ˈskɹu/",
+    "partOfSpeech": "noun",
+    "definition": "A (usually) metal fastener consisting of a partially or completely threaded shank, sometimes with a threaded point, and a head.",
+    "tier": "common"
+  },
+  "shade": {
+    "ipa": "/ˈʃeɪ̯d/",
+    "partOfSpeech": "noun",
+    "definition": "Darkness where light, particularly sunlight, is blocked.",
+    "tier": "common"
+  },
+  "shelf": {
+    "ipa": "/ʃɛlf/",
+    "partOfSpeech": "noun",
+    "definition": "A flat, rigid structure, fixed at right angles to a wall or forming a part of a cabinet, desk, etc., and used to display, store, or support objects.",
+    "tier": "common"
+  },
+  "shine": {
+    "ipa": "/ʃaɪn/",
+    "partOfSpeech": "verb",
+    "definition": "To emit light, so as to glow.",
+    "tier": "common"
+  },
+  "shirt": {
+    "ipa": "/ʃɜɹt/",
+    "partOfSpeech": "noun",
+    "definition": "An article of clothing that is worn on the upper part of the body, often with sleeves that cover some or all of the arms.",
+    "tier": "common"
+  },
+  "shock": {
+    "ipa": "/ʃɑk/",
+    "partOfSpeech": "noun",
+    "definition": "A sudden, heavy impact.",
+    "tier": "common"
+  },
+  "shore": {
+    "ipa": "/ʃɔɹ/",
+    "partOfSpeech": "noun",
+    "definition": "Land adjoining a non-flowing body of water, such as an ocean, lake or pond.",
+    "tier": "common"
+  },
+  "skate": {
+    "ipa": "/skeɪt/",
+    "partOfSpeech": "noun",
+    "definition": "A runner or blade, usually of steel, with a frame shaped to fit the sole of a shoe, made to be fastened under the foot, and used for gliding on ice.",
+    "tier": "common"
+  },
+  "skill": {
+    "ipa": "/skɪl/",
+    "partOfSpeech": "noun",
+    "definition": "A capacity to do something well; a technique, an ability, usually acquired or learned, as opposed to abilities that are regarded as innate.",
+    "tier": "common"
+  },
+  "skirt": {
+    "ipa": "/skɚt/",
+    "partOfSpeech": "noun",
+    "definition": "A separate article of clothing, usually worn by women and girls, that hangs from the waist and covers the lower torso and part of the legs.",
+    "tier": "common"
+  },
+  "skull": {
+    "ipa": "/ˈskʌl/",
+    "partOfSpeech": "noun",
+    "definition": "The main bones of the head considered as a unit; including the cranium, facial bones, and mandible.",
+    "tier": "common"
+  },
+  "slice": {
+    "ipa": "/slaɪs/",
+    "partOfSpeech": "noun",
+    "definition": "A thin, broad piece cut off.",
+    "tier": "common"
+  },
+  "slide": {
+    "ipa": "/ˈslaɪ̯d/",
+    "partOfSpeech": "verb",
+    "definition": "To (cause to) move in continuous contact with a surface.",
+    "tier": "common"
+  },
+  "small": {
+    "ipa": "/smɔl/",
+    "partOfSpeech": "adjective",
+    "definition": "Not large or big; insignificant; few in number.",
+    "tier": "common"
+  },
+  "smart": {
+    "ipa": "/smɑɹt/",
+    "partOfSpeech": "adjective",
+    "definition": "Exhibiting social ability or cleverness.",
+    "tier": "common"
+  },
+  "smoke": {
+    "ipa": "/smoʊk/",
+    "partOfSpeech": "noun",
+    "definition": "The visible vapor/vapour, gases, and fine particles given off by burning or smoldering material.",
+    "tier": "common"
+  },
+  "snack": {
+    "ipa": "/snæk/",
+    "partOfSpeech": "noun",
+    "definition": "A light meal.",
+    "tier": "common"
+  },
+  "solar": {
+    "ipa": "/ˈsoʊ.ləɹ/",
+    "partOfSpeech": "adjective",
+    "definition": "Of or pertaining to the sun; proceeding from the sun.",
+    "tier": "common"
+  },
+  "sound": {
+    "ipa": "/ˈsaʊ̯nd/",
+    "partOfSpeech": "noun",
+    "definition": "A sensation perceived by the ear caused by the vibration of air or some other medium.",
+    "tier": "common"
+  },
+  "south": {
+    "ipa": "/ˈsaʊ̯θ/",
+    "partOfSpeech": "noun",
+    "definition": "The direction towards the pole to the right-hand side of someone facing east.",
+    "tier": "common"
+  },
+  "spark": {
+    "ipa": "/ˈspɑɹk/",
+    "partOfSpeech": "noun",
+    "definition": "A small particle of glowing matter, either molten or on fire, resulting from an electrical surge or excessive heat created by friction.",
+    "tier": "common"
+  },
+  "speed": {
+    "ipa": "/spiːd/",
+    "partOfSpeech": "noun",
+    "definition": "The rate of motion or action, specifically the magnitude of the velocity.",
+    "tier": "common"
+  },
+  "spell": {
+    "ipa": "/spɛl/",
+    "partOfSpeech": "noun",
+    "definition": "Words or a formula supposed to have magical powers.",
+    "tier": "common"
+  },
+  "spice": {
+    "ipa": "/spaɪs/",
+    "partOfSpeech": "noun",
+    "definition": "Aromatic or pungent plant matter (usually dried) used to season or flavor food.",
+    "tier": "common"
+  },
+  "spine": {
+    "ipa": "/spaɪn/",
+    "partOfSpeech": "noun",
+    "definition": "A series of bones situated at the back from the head to the pelvis of a human, or from the head to the tail of an animal, enclosing the spinal cord.",
+    "tier": "common"
+  },
+  "sport": {
+    "ipa": "/spoɹt/",
+    "partOfSpeech": "noun",
+    "definition": "Any activity that uses physical exertion or skills competitively under a set of rules that is not based on aesthetics.",
+    "tier": "common"
+  },
+  "spray": {
+    "ipa": "/spɹeɪ/",
+    "partOfSpeech": "noun",
+    "definition": "A fine, gentle, dispersed mist of liquid.",
+    "tier": "common"
+  },
+  "squad": {
+    "ipa": "/ˈskwɑd/",
+    "partOfSpeech": "noun",
+    "definition": "A group of people organized for some common purpose, usually of about ten members.",
+    "tier": "common"
+  },
+  "stage": {
+    "ipa": "/steɪd͡ʒ/",
+    "partOfSpeech": "noun",
+    "definition": "A platform; a surface, generally elevated, upon which show performances or other public events are given.",
+    "tier": "common"
+  },
+  "stair": {
+    "ipa": "/stɛɚ/",
+    "partOfSpeech": "noun",
+    "definition": "A single step in a staircase.",
+    "tier": "common"
+  },
+  "stamp": {
+    "ipa": "/stæmp/",
+    "partOfSpeech": "noun",
+    "definition": "A small piece of paper, with a design and a face value, used to prepay postage or other dues such as tax or licence fees.",
+    "tier": "common"
+  },
+  "steak": {
+    "ipa": "/steɪk/",
+    "partOfSpeech": "noun",
+    "definition": "Beefsteak: a slice of beef, broiled or cut for broiling.",
+    "tier": "common"
+  },
+  "steel": {
+    "ipa": "/stiːl/",
+    "partOfSpeech": "noun",
+    "definition": "An artificial metal produced from iron, harder and more elastic than elemental iron.",
+    "tier": "common"
+  },
+  "stick": {
+    "ipa": "/stɪk/",
+    "partOfSpeech": "noun",
+    "definition": "An elongated piece of wood or similar material, typically put to some use, for example as a wand or baton.",
+    "tier": "common"
+  },
+  "stool": {
+    "ipa": "/stuːl/",
+    "partOfSpeech": "noun",
+    "definition": "A seat, especially for one person and without armrests.",
+    "tier": "common"
+  },
+  "store": {
+    "ipa": "/stɔɹ/",
+    "partOfSpeech": "noun",
+    "definition": "A building (or portion thereof) where items may be purchased.",
+    "tier": "common"
+  },
+  "story": {
+    "ipa": "/ˈstɔɹ.i/",
+    "partOfSpeech": "noun",
+    "definition": "An account of real or fictional events.",
+    "tier": "common"
+  },
+  "stove": {
+    "ipa": "/stoʊv/",
+    "partOfSpeech": "noun",
+    "definition": "A device for heating food; a cooker.",
+    "tier": "common"
+  },
+  "straw": {
+    "ipa": "/stɹɔ/",
+    "partOfSpeech": "noun",
+    "definition": "A dried stalk of a cereal plant.",
+    "tier": "common"
+  },
+  "study": {
+    "ipa": "/ˈstʌd.i/",
+    "partOfSpeech": "verb",
+    "definition": "To review materials already learned in order to make sure one does not forget them, usually in preparation for an examination.",
+    "tier": "common"
+  },
+  "style": {
+    "ipa": "/staɪl/",
+    "partOfSpeech": "noun",
+    "definition": "A particular manner of creating, doing, or presenting something, especially a work of architecture or art.",
+    "tier": "common"
+  },
+  "sunny": {
+    "ipa": "/ˈsʌni/",
+    "partOfSpeech": "adjective",
+    "definition": "Featuring a lot of sunshine.",
+    "tier": "common"
+  },
+  "sushi": {
+    "ipa": "/ˈsuʃi/",
+    "partOfSpeech": "noun",
+    "definition": "A Japanese dish made of small portions of sticky white rice flavored with vinegar, usually wrapped in seaweed and filled or topped with fish, vegetables or meat.",
+    "tier": "common"
+  },
+  "swamp": {
+    "ipa": "/ˈswɑmp/",
+    "partOfSpeech": "noun",
+    "definition": "An area of wet (water-saturated), spongy (soft) land, often with trees.",
+    "tier": "common"
+  },
+  "sweat": {
+    "ipa": "/swɛt/",
+    "partOfSpeech": "noun",
+    "definition": "Fluid that exits the body through pores in the skin usually due to physical stress and/or high temperature.",
+    "tier": "common"
+  },
+  "swing": {
+    "ipa": "/ˈswɪŋ/",
+    "partOfSpeech": "noun",
+    "definition": "A hanging seat that can swing back and forth, in a children's playground, for acrobats in a circus, or on a porch for relaxing.",
+    "tier": "common"
+  },
+  "sword": {
+    "ipa": "/soɹd/",
+    "partOfSpeech": "noun",
+    "definition": "A long bladed weapon with a grip and typically a pommel and crossguard (together forming a hilt), which is designed to cut, stab, slash and/or hack.",
+    "tier": "common"
+  },
+  "syrup": {
+    "ipa": "/ˈsɪɹ.əp/",
+    "partOfSpeech": "noun",
+    "definition": "Any thick liquid that has a high sugar content and which is added to or poured over food as a flavoring.",
+    "tier": "common"
+  },
+  "taste": {
+    "ipa": "/teɪst/",
+    "partOfSpeech": "noun",
+    "definition": "One of the sensations produced by the tongue in response to certain chemicals; the quality of giving this sensation.",
+    "tier": "common"
+  },
+  "teach": {
+    "ipa": "/tiːt͡ʃ/",
+    "partOfSpeech": "verb",
+    "definition": "To pass on knowledge to.",
+    "tier": "common"
+  },
+  "theme": {
+    "ipa": "/θiːm/",
+    "partOfSpeech": "noun",
+    "definition": "A subject, now especially of a talk or an artistic piece; a topic.",
+    "tier": "common"
+  },
+  "thief": {
+    "ipa": "/ˈθiːf/",
+    "partOfSpeech": "noun",
+    "definition": "One who carries out a theft.",
+    "tier": "common"
+  },
+  "thing": {
+    "ipa": "/θɪŋ/",
+    "partOfSpeech": "noun",
+    "definition": "That which is considered to exist as a separate entity, object, quality or concept.",
+    "tier": "common"
+  },
+  "thorn": {
+    "ipa": "/θoɹn/",
+    "partOfSpeech": "noun",
+    "definition": "A modified branch that is hard and sharp like a spike.",
+    "tier": "common"
+  },
+  "three": {
+    "ipa": "/θɹiː/",
+    "partOfSpeech": "numeral",
+    "definition": "A numerical value equal to 3; the number following two and preceding four.",
+    "tier": "common"
+  },
+  "throw": {
+    "ipa": "/θɹoʊ/",
+    "partOfSpeech": "verb",
+    "definition": "To hurl; to release (an object) with some force from one’s hands, an apparatus, etc. so that it moves rapidly through the air.",
+    "tier": "common"
+  },
+  "thumb": {
+    "ipa": "/ˈθʌm/",
+    "partOfSpeech": "noun",
+    "definition": "The shortest and thickest digit of the hand that for humans has the most mobility and can be made to oppose (moved to touch) all of the other fingers.",
+    "tier": "common"
+  },
+  "title": {
+    "ipa": "/ˈtaɪ̯.təl/",
+    "partOfSpeech": "noun",
+    "definition": "The name of a film, musical piece, painting, or other work of art.",
+    "tier": "common"
+  },
+  "today": {
+    "ipa": "/təˈdeɪ/",
+    "partOfSpeech": "adverb",
+    "definition": "On the current day or date.",
+    "tier": "common"
+  },
+  "topic": {
+    "ipa": "/ˈtɑpɪk/",
+    "partOfSpeech": "noun",
+    "definition": "A subject; a theme; a category or general area of interest.",
+    "tier": "common"
+  },
+  "torch": {
+    "ipa": "/ˈtoɹt͡ʃ/",
+    "partOfSpeech": "noun",
+    "definition": "A stick of wood or plant fibres twisted together, with one end soaked in a flammable substance such as resin or tallow and set on fire.",
+    "tier": "common"
+  },
+  "towel": {
+    "ipa": "/ˈtaʊ̯əl/",
+    "partOfSpeech": "noun",
+    "definition": "A cloth used for wiping, especially one used for drying anything wet, such as a person after a bath.",
+    "tier": "common"
+  },
+  "toxic": {
+    "ipa": "/ˈtɑk.sɪk/",
+    "partOfSpeech": "adjective",
+    "definition": "Having a chemical nature that is harmful to health or lethal if consumed or otherwise entering into the body in sufficient quantities.",
+    "tier": "common"
+  },
+  "trade": {
+    "ipa": "/tɹeɪd/",
+    "partOfSpeech": "noun",
+    "definition": "The buying and selling of goods and services on a market.",
+    "tier": "common"
+  },
+  "trail": {
+    "ipa": "/tɹeɪl/",
+    "partOfSpeech": "noun",
+    "definition": "A route for travel over land, especially a narrow, unpaved pathway for use by hikers, horseback riders, etc.",
+    "tier": "common"
+  },
+  "trash": {
+    "ipa": "/tɹæʃ/",
+    "partOfSpeech": "noun",
+    "definition": "Useless physical things to be discarded; rubbish; refuse.",
+    "tier": "common"
+  },
+  "treat": {
+    "ipa": "/tɹiːt/",
+    "partOfSpeech": "noun",
+    "definition": "An entertainment, outing, food, drink, or other indulgence provided by someone for the enjoyment of others.",
+    "tier": "common"
+  },
+  "trial": {
+    "ipa": "/ˈtɹaɪəl/",
+    "partOfSpeech": "noun",
+    "definition": "An occasion on which a person or thing is tested to find out how well they perform or how suitable they are.",
+    "tier": "common"
+  },
+  "tribe": {
+    "ipa": "/tɹaɪb/",
+    "partOfSpeech": "noun",
+    "definition": "An ethnic group larger than a band or clan (and which may contain clans) but smaller than a nation.",
+    "tier": "common"
+  },
+  "trick": {
+    "ipa": "/ˈtɹɪk/",
+    "partOfSpeech": "noun",
+    "definition": "Something designed to fool, dupe, outsmart, mislead or swindle.",
+    "tier": "common"
+  },
+  "troll": {
+    "ipa": "/tɹɑl/",
+    "partOfSpeech": "noun",
+    "definition": "A giant supernatural being, especially a grotesque humanoid creature living in caves or hills or under bridges.",
+    "tier": "common"
+  },
+  "trout": {
+    "ipa": "/tɹaʊt/",
+    "partOfSpeech": "noun",
+    "definition": "Any of several species of fish in Salmonidae, closely related to salmon, and distinguished by spawning more than once.",
+    "tier": "common"
+  },
+  "trunk": {
+    "ipa": "/tɹʌŋk/",
+    "partOfSpeech": "noun",
+    "definition": "The usually single, more or less upright part of a tree, between the roots and the branches.",
+    "tier": "common"
+  },
+  "trust": {
+    "ipa": "/tɹʌst/",
+    "partOfSpeech": "noun",
+    "definition": "Confidence in or reliance on some person or quality.",
+    "tier": "common"
+  },
+  "truth": {
+    "ipa": "/tɹuθ/",
+    "partOfSpeech": "noun",
+    "definition": "True facts, genuine depiction or statements of reality.",
+    "tier": "common"
+  },
+  "tulip": {
+    "ipa": "/ˈtulɪp/",
+    "partOfSpeech": "noun",
+    "definition": "A type of flowering plant, genus Tulipa.",
+    "tier": "common"
+  },
+  "twist": {
+    "ipa": "/twɪst/",
+    "partOfSpeech": "verb",
+    "definition": "To turn the ends of something, usually thread, rope etc., in opposite directions, often using force.",
+    "tier": "common"
+  },
+  "uncle": {
+    "ipa": "/ˈʌŋkəl/",
+    "partOfSpeech": "noun",
+    "definition": "The brother or brother-in-law of one’s parent.",
+    "tier": "common"
+  },
+  "union": {
+    "ipa": "/ˈjuː.njən/",
+    "partOfSpeech": "noun",
+    "definition": "The act of uniting or joining two or more things into one.",
+    "tier": "common"
+  },
+  "upset": {
+    "ipa": "/ˈʌp.sɛt/",
+    "partOfSpeech": "adjective",
+    "definition": "Angry, distressed, or unhappy.",
+    "tier": "common"
+  },
+  "urban": {
+    "ipa": "/ˈɝbən/",
+    "partOfSpeech": "adjective",
+    "definition": "Of, pertaining to, characteristic of, or happening or located in, a city or town.",
+    "tier": "common"
+  },
+  "video": {
+    "ipa": "/ˈvɪd.i.oʊ/",
+    "partOfSpeech": "noun",
+    "definition": "Transient visual content or media, processed with technology, especially electronic.",
+    "tier": "common"
+  },
+  "visit": {
+    "ipa": "/ˈvɪzɪt/",
+    "partOfSpeech": "verb",
+    "definition": "To go to (a place) for pleasure, on an errand, etc.",
+    "tier": "common"
+  },
+  "vivid": {
+    "ipa": "/ˈvɪvɪd/",
+    "partOfSpeech": "adjective",
+    "definition": "Clear, detailed, or powerful.",
+    "tier": "common"
+  },
+  "vocal": {
+    "ipa": "/ˈvoʊ̯.kəl/",
+    "partOfSpeech": "adjective",
+    "definition": "Of, pertaining to, or resembling the human voice or speech.",
+    "tier": "common"
+  },
+  "voice": {
+    "ipa": "/vɔɪs/",
+    "partOfSpeech": "noun",
+    "definition": "Sound uttered by the mouth, especially by human beings in speech or song; sound thus uttered considered as possessing some special quality or character.",
+    "tier": "common"
+  },
+  "waist": {
+    "ipa": "/weɪst/",
+    "partOfSpeech": "noun",
+    "definition": "The part of the body between the pelvis and the stomach.",
+    "tier": "common"
+  },
+  "waste": {
+    "ipa": "/ˈweɪ̯st/",
+    "partOfSpeech": "noun",
+    "definition": "Excess of material, useless by-products, or damaged, unsaleable products; garbage; rubbish.",
+    "tier": "common"
+  },
+  "watch": {
+    "ipa": "/ˈwɑt͡ʃ/",
+    "partOfSpeech": "noun",
+    "definition": "A portable or wearable timepiece.",
+    "tier": "common"
+  },
+  "wheat": {
+    "ipa": "/ˈwiːt/",
+    "partOfSpeech": "noun",
+    "definition": "Any of the several cereal grasses of the genus Triticum that are widely grown for their grain.",
+    "tier": "common"
+  },
+  "white": {
+    "ipa": "/ˈwaɪt/",
+    "partOfSpeech": "adjective",
+    "definition": "Bright and colourless; reflecting equal quantities of all frequencies of visible light.",
+    "tier": "common"
+  },
+  "whole": {
+    "ipa": "/hoʊl/",
+    "partOfSpeech": "adjective",
+    "definition": "Entire, undivided.",
+    "tier": "common"
+  },
+  "woman": {
+    "ipa": "/ˈwʊmən/",
+    "partOfSpeech": "noun",
+    "definition": "An adult female human.",
+    "tier": "common"
+  },
+  "worry": {
+    "ipa": "/ˈwʌɹ.i/",
+    "partOfSpeech": "verb",
+    "definition": "To be troubled; to give way to mental anxiety or doubt.",
+    "tier": "common"
+  },
+  "wound": {
+    "ipa": "/ˈwund/",
+    "partOfSpeech": "noun",
+    "definition": "An injury, such as a cut, stab, or tear, to a (usually external) part of the body.",
+    "tier": "common"
+  },
+  "wrist": {
+    "ipa": "/ɹɪst/",
+    "partOfSpeech": "noun",
+    "definition": "The complex joint between forearm bones, carpus, and metacarpals where the hand is attached to the arm; the carpus in a narrow sense.",
+    "tier": "common"
+  },
+  "write": {
+    "ipa": "/ɹaɪt/",
+    "partOfSpeech": "verb",
+    "definition": "To form letters, words or symbols on a surface in order to communicate.",
+    "tier": "common"
+  },
+  "wrong": {
+    "ipa": "/ˈɹɔŋ/",
+    "partOfSpeech": "adjective",
+    "definition": "Incorrect or untrue.",
+    "tier": "common"
+  },
+  "yacht": {
+    "ipa": "/jɑt/",
+    "partOfSpeech": "noun",
+    "definition": "A slick and light ship for making pleasure trips or racing on water, having sails but often motor-powered.",
+    "tier": "common"
+  },
+  "yeast": {
+    "ipa": "/jiːst/",
+    "partOfSpeech": "noun",
+    "definition": "A single-celled fungus of any of a wide variety of taxonomic families.",
+    "tier": "common"
+  },
+  "young": {
+    "ipa": "/jʌŋ/",
+    "partOfSpeech": "adjective",
+    "definition": "In the early part of growth or life; born not long ago.",
+    "tier": "common"
+  },
+  "vault": {
+    "ipa": "/vɑlt/",
+    "partOfSpeech": "noun",
+    "definition": "An arched masonry structure supporting and forming a ceiling, whether freestanding or forming part of a larger building.",
+    "tier": "common"
+  },
   "abash": {
     "ipa": "/əˈbæʃ/",
     "partOfSpeech": "verb",
@@ -2997,6 +4497,1506 @@
     "ipa": "/ˈliːmə(ɹ)/",
     "partOfSpeech": "noun",
     "definition": "Any strepsirrhine primate of the superfamily Lemuroidea, native only to Madagascar and some surrounding islands.",
+    "tier": "rare"
+  },
+  "abaft": {
+    "ipa": "/əˈbæft/",
+    "partOfSpeech": "preposition",
+    "definition": "Behind; toward the stern relative to some other object or position; aft of.",
+    "tier": "rare"
+  },
+  "abase": {
+    "ipa": "/əˈbeɪs/",
+    "partOfSpeech": "verb",
+    "definition": "To lower, as in condition in life, office, rank, etc., so as to cause pain or hurt feelings; to degrade, to depress, to humble, to humiliate.",
+    "tier": "rare"
+  },
+  "addle": {
+    "ipa": "/ˈæ.dəl/",
+    "partOfSpeech": "verb",
+    "definition": "To make or become addled; to muddle or confuse.",
+    "tier": "rare"
+  },
+  "aster": {
+    "ipa": "/ˈæs.tə(ɹ)/",
+    "partOfSpeech": "noun",
+    "definition": "Any of several plants of the genus Aster; one of its flowers.",
+    "tier": "rare"
+  },
+  "afoul": {
+    "ipa": "/əˈfaʊl/",
+    "partOfSpeech": "adverb",
+    "definition": "In a state of collision or entanglement.",
+    "tier": "rare"
+  },
+  "agora": {
+    "ipa": "/ˈæ.ɡə.ɹə/",
+    "partOfSpeech": "noun",
+    "definition": "A place for gathering.",
+    "tier": "rare"
+  },
+  "alder": {
+    "ipa": "/ˈɔldɚ/",
+    "partOfSpeech": "noun",
+    "definition": "Any of several trees or shrubs of the genus Alnus, belonging to the birch family.",
+    "tier": "rare"
+  },
+  "alloy": {
+    "ipa": "/ˈæ.lɔɪ/",
+    "partOfSpeech": "noun",
+    "definition": "A metal that is a combination of two or more elements, at least one of which is a metal, a base metal.",
+    "tier": "rare"
+  },
+  "amend": {
+    "ipa": "/əˈmɛnd/",
+    "partOfSpeech": "verb",
+    "definition": "To make better; improve.",
+    "tier": "rare"
+  },
+  "annex": {
+    "ipa": "/ˈænɛks/",
+    "partOfSpeech": "noun",
+    "definition": "An addition, an extension.",
+    "tier": "rare"
+  },
+  "anode": {
+    "ipa": "/ˈæn.oʊd/",
+    "partOfSpeech": "noun",
+    "definition": "An electrode, of a cell or other electrically polarized device, through which a positive current of electricity flows inwards.",
+    "tier": "rare"
+  },
+  "ardor": {
+    "ipa": "/ˈɑːɹdɚ/",
+    "partOfSpeech": "noun",
+    "definition": "Great warmth of feeling; fervor; passion.",
+    "tier": "rare"
+  },
+  "astir": {
+    "ipa": "/əˈstɝ/",
+    "partOfSpeech": "adjective",
+    "definition": "In motion; characterized by motion.",
+    "tier": "rare"
+  },
+  "avast": {
+    "ipa": "/əˈvæst/",
+    "partOfSpeech": "interjection",
+    "definition": "Hold fast! Cease! Stop! Desist! Wait!",
+    "tier": "rare"
+  },
+  "axial": {
+    "ipa": "/ˈæk.si.əl/",
+    "partOfSpeech": "adjective",
+    "definition": "Relating to, resembling, or situated on an axis.",
+    "tier": "rare"
+  },
+  "barge": {
+    "ipa": "/ˈbɑɹd͡ʒ/",
+    "partOfSpeech": "noun",
+    "definition": "A large flat-bottomed towed or self-propelled boat used mainly for river and canal transport of heavy goods or bulk cargo.",
+    "tier": "rare"
+  },
+  "baron": {
+    "ipa": "/ˈbæɹən/",
+    "partOfSpeech": "noun",
+    "definition": "The male ruler of a barony.",
+    "tier": "rare"
+  },
+  "bawdy": {
+    "ipa": "/ˈbɔ.di/",
+    "partOfSpeech": "adjective",
+    "definition": "Obscene; filthy; unchaste.",
+    "tier": "rare"
+  },
+  "beech": {
+    "ipa": "/ˈbiːt͡ʃ/",
+    "partOfSpeech": "noun",
+    "definition": "A tree of the genus Fagus having a smooth, light grey trunk, oval, pointed leaves, and many branches.",
+    "tier": "rare"
+  },
+  "beset": {
+    "ipa": "/bəˈsɛt/",
+    "partOfSpeech": "verb",
+    "definition": "To assail or attack (someone) from all sides; to set about.",
+    "tier": "rare"
+  },
+  "bidet": {
+    "ipa": "/bɪˈdeɪ/",
+    "partOfSpeech": "noun",
+    "definition": "A low-mounted plumbing fixture or type of sink intended for washing the external genitalia and the anus.",
+    "tier": "rare"
+  },
+  "birch": {
+    "ipa": "/bɝt͡ʃ/",
+    "partOfSpeech": "noun",
+    "definition": "Any of various trees of the genus Betula, native to countries in the Northern Hemisphere.",
+    "tier": "rare"
+  },
+  "bleak": {
+    "ipa": "/bliːk/",
+    "partOfSpeech": "adjective",
+    "definition": "Unhappy; cheerless; miserable; emotionally desolate.",
+    "tier": "rare"
+  },
+  "blurb": {
+    "ipa": "/blɝ(ː)b/",
+    "partOfSpeech": "noun",
+    "definition": "A short description of a book, film, or other work, written and used for promotional purposes.",
+    "tier": "rare"
+  },
+  "borax": {
+    "ipa": "/ˈbɔɹ.æks/",
+    "partOfSpeech": "noun",
+    "definition": "A white or grey crystalline salt, found in nature as a mineral, with a slight alkaline taste.",
+    "tier": "rare"
+  },
+  "avail": {
+    "ipa": "/əˈveɪl/",
+    "partOfSpeech": "verb",
+    "definition": "To turn to the advantage of.",
+    "tier": "rare"
+  },
+  "brisk": {
+    "ipa": "/bɹɪsk/",
+    "partOfSpeech": "adjective",
+    "definition": "Full of liveliness and activity; characterized by quickness of motion or action.",
+    "tier": "rare"
+  },
+  "broil": {
+    "ipa": "/bɹɔɪl/",
+    "partOfSpeech": "verb",
+    "definition": "To cook by direct, radiant heat.",
+    "tier": "rare"
+  },
+  "brute": {
+    "ipa": "/bɹut/",
+    "partOfSpeech": "noun",
+    "definition": "A person with the characteristics of an unthinking animal; a coarse or brutal person.",
+    "tier": "rare"
+  },
+  "bulge": {
+    "ipa": "/ˈbʌldʒ/",
+    "partOfSpeech": "noun",
+    "definition": "An object which is sticking out from a surface; a swelling, protuberant part; a bending outward, especially when caused by pressure.",
+    "tier": "rare"
+  },
+  "butte": {
+    "ipa": "/ˈbʌt/",
+    "partOfSpeech": "noun",
+    "definition": "An isolated hill with steep sides and a flat top.",
+    "tier": "rare"
+  },
+  "cacao": {
+    "ipa": "/kəˈkaʊ/",
+    "partOfSpeech": "noun",
+    "definition": "A tree, Theobroma cacao, whose seed is used to make chocolate.",
+    "tier": "rare"
+  },
+  "cache": {
+    "ipa": "/kæʃ/",
+    "partOfSpeech": "noun",
+    "definition": "A store, protected and often hidden in some way, of things that may be required in the future, such that they can be retrieved rapidly.",
+    "tier": "rare"
+  },
+  "cameo": {
+    "ipa": "/ˈkæm.i.oʊ/",
+    "partOfSpeech": "noun",
+    "definition": "A piece of jewelry, etc., carved in relief.",
+    "tier": "rare"
+  },
+  "caper": {
+    "ipa": "/ˈkeɪpɚ/",
+    "partOfSpeech": "noun",
+    "definition": "A playful leap or jump.",
+    "tier": "rare"
+  },
+  "caste": {
+    "ipa": "/kæst/",
+    "partOfSpeech": "noun",
+    "definition": "Any of the hereditary social classes and subclasses of South Asian societies or similar found historically in other cultures.",
+    "tier": "rare"
+  },
+  "chafe": {
+    "ipa": "/t͡ʃeɪf/",
+    "partOfSpeech": "verb",
+    "definition": "To fret and wear by rubbing.",
+    "tier": "rare"
+  },
+  "chime": {
+    "ipa": "/tʃaɪm/",
+    "partOfSpeech": "noun",
+    "definition": "A musical instrument producing a sound when struck, similar to a bell (e.g. a tubular metal bar) or actually a bell.",
+    "tier": "rare"
+  },
+  "chive": {
+    "ipa": "/t͡ʃaɪv/",
+    "partOfSpeech": "noun",
+    "definition": "A perennial plant, Allium schoenoprasum, related to the onion.",
+    "tier": "rare"
+  },
+  "cloak": {
+    "ipa": "/kloʊk/",
+    "partOfSpeech": "noun",
+    "definition": "A long outer garment worn over the shoulders covering the back; a cape, often with a hood.",
+    "tier": "rare"
+  },
+  "corps": {
+    "ipa": "/koɹ/",
+    "partOfSpeech": "noun",
+    "definition": "A battlefield formation composed of two or more divisions.",
+    "tier": "rare"
+  },
+  "creak": {
+    "ipa": "/kɹiːk/",
+    "partOfSpeech": "noun",
+    "definition": "The sound produced by anything that creaks; a creaking.",
+    "tier": "rare"
+  },
+  "crepe": {
+    "ipa": "/kɹeɪp/",
+    "partOfSpeech": "noun",
+    "definition": "A flat, round, pancakelike pastry from Lower Brittany, made from wheat flour.",
+    "tier": "rare"
+  },
+  "crimp": {
+    "ipa": "/kɹɪmp/",
+    "partOfSpeech": "verb",
+    "definition": "To press into small ridges or folds, to pleat, to corrugate.",
+    "tier": "rare"
+  },
+  "crock": {
+    "ipa": "/kɹɑk/",
+    "partOfSpeech": "noun",
+    "definition": "A stoneware or earthenware jar or storage container.",
+    "tier": "rare"
+  },
+  "cruet": {
+    "ipa": "/ˈkɹu.ɪt/",
+    "partOfSpeech": "noun",
+    "definition": "A small bottle or container used to hold a condiment, such as oil, vinegar, salt, or pepper, for use at a dining table.",
+    "tier": "rare"
+  },
+  "curse": {
+    "ipa": "/ˈkɝs/",
+    "partOfSpeech": "noun",
+    "definition": "A supernatural detriment or hindrance; a bane.",
+    "tier": "rare"
+  },
+  "daunt": {
+    "ipa": "/dɔnt/",
+    "partOfSpeech": "verb",
+    "definition": "To discourage, intimidate.",
+    "tier": "rare"
+  },
+  "decal": {
+    "ipa": "/ˈdiːkæl/",
+    "partOfSpeech": "noun",
+    "definition": "A design or picture produced in order to be transferred to another surface either permanently or temporarily.",
+    "tier": "rare"
+  },
+  "deity": {
+    "ipa": "/ˈdi.ə.ti/",
+    "partOfSpeech": "noun",
+    "definition": "A supernatural divine being; a god or goddess.",
+    "tier": "rare"
+  },
+  "derby": {
+    "ipa": "/ˈdɝ.bi/",
+    "partOfSpeech": "noun",
+    "definition": "Any of several annual horse races.",
+    "tier": "rare"
+  },
+  "dingy": {
+    "ipa": "/ˈdɪn.d͡ʒi/",
+    "partOfSpeech": "adjective",
+    "definition": "Dark, dull.",
+    "tier": "rare"
+  },
+  "divan": {
+    "ipa": "/dɪˈvæn/",
+    "partOfSpeech": "noun",
+    "definition": "A couch or sofa-like piece of furniture made of a mattress lying against the wall and on either the floor or an elevated structure.",
+    "tier": "rare"
+  },
+  "dowse": {
+    "ipa": "/daʊs/",
+    "partOfSpeech": "verb",
+    "definition": "To use the dipping or divining rod, as in search of water, ore, etc.",
+    "tier": "rare"
+  },
+  "drape": {
+    "ipa": "/dɹeɪp/",
+    "partOfSpeech": "noun",
+    "definition": "A curtain; a drapery.",
+    "tier": "rare"
+  },
+  "drool": {
+    "ipa": "/dɹuːl/",
+    "partOfSpeech": "verb",
+    "definition": "To secrete saliva, especially in anticipation of food.",
+    "tier": "rare"
+  },
+  "dunce": {
+    "ipa": "/dʌns/",
+    "partOfSpeech": "noun",
+    "definition": "An unintelligent person.",
+    "tier": "rare"
+  },
+  "ebony": {
+    "ipa": "/ˈɛb.ən.i/",
+    "partOfSpeech": "noun",
+    "definition": "A hard, dense, deep black wood from various subtropical and tropical trees, especially of the genus Diospyros.",
+    "tier": "rare"
+  },
+  "eject": {
+    "ipa": "/ɪˈd͡ʒɛkt/",
+    "partOfSpeech": "verb",
+    "definition": "To compel (a person or persons) to leave.",
+    "tier": "rare"
+  },
+  "elfin": {
+    "ipa": "/ˈɛlfɪn/",
+    "partOfSpeech": "adjective",
+    "definition": "Resembling an elf or elves, especially in tiny size or features.",
+    "tier": "rare"
+  },
+  "elude": {
+    "ipa": "/ɪˈlud/",
+    "partOfSpeech": "verb",
+    "definition": "To evade or escape from (someone or something), especially by using cunning or skill.",
+    "tier": "rare"
+  },
+  "endow": {
+    "ipa": "/ɪnˈdaʊ/",
+    "partOfSpeech": "verb",
+    "definition": "To give property to (someone) as a gift; specifically, to provide (a person or institution) with support in the form of a permanent fund of money or other benefits.",
+    "tier": "rare"
+  },
+  "erode": {
+    "ipa": "/ɪˈɹoʊd/",
+    "partOfSpeech": "verb",
+    "definition": "To wear away by abrasion, corrosion, or chemical reaction.",
+    "tier": "rare"
+  },
+  "etude": {
+    "ipa": "/ˈeɪt(j)ud/",
+    "partOfSpeech": "noun",
+    "definition": "A short piece of music, designed to give a performer practice in a particular area or skill.",
+    "tier": "rare"
+  },
+  "exile": {
+    "ipa": "/ˈɛɡzaɪl/",
+    "partOfSpeech": "noun",
+    "definition": "The state of being banished from one's home or country.",
+    "tier": "rare"
+  },
+  "extol": {
+    "ipa": "/ɪkˈstoʊl/",
+    "partOfSpeech": "verb",
+    "definition": "To praise; to make high.",
+    "tier": "rare"
+  },
+  "fable": {
+    "ipa": "/ˈfeɪbəl/",
+    "partOfSpeech": "noun",
+    "definition": "A fictitious narrative intended to enforce some useful truth or precept, usually with animals and creatures, etc. as characters; an apologue.",
+    "tier": "rare"
+  },
+  "feign": {
+    "ipa": "/ˈfeɪ̯n/",
+    "partOfSpeech": "verb",
+    "definition": "To make a false show or pretence of; to counterfeit or simulate.",
+    "tier": "rare"
+  },
+  "felon": {
+    "ipa": "/ˈfɛlən/",
+    "partOfSpeech": "noun",
+    "definition": "A person who has committed a felony; specifically, one who has been tried and convicted of such a crime.",
+    "tier": "rare"
+  },
+  "ficus": {
+    "ipa": "/ˈfaɪkəs/",
+    "partOfSpeech": "noun",
+    "definition": "Any plant belonging to the genus Ficus, including the rubber plant, of species Ficus elastica.",
+    "tier": "rare"
+  },
+  "fiery": {
+    "ipa": "/ˈfaɪəɹi/",
+    "partOfSpeech": "adjective",
+    "definition": "Of or relating to fire.",
+    "tier": "rare"
+  },
+  "filly": {
+    "ipa": "/ˈfɪli/",
+    "partOfSpeech": "noun",
+    "definition": "A young female horse.",
+    "tier": "rare"
+  },
+  "fleck": {
+    "ipa": "/flɛk/",
+    "partOfSpeech": "noun",
+    "definition": "A small spot or streak; a speckle.",
+    "tier": "rare"
+  },
+  "floss": {
+    "ipa": "/flɔs/",
+    "partOfSpeech": "noun",
+    "definition": "A thread used to clean the gaps between the teeth.",
+    "tier": "rare"
+  },
+  "flume": {
+    "ipa": "/fluːm/",
+    "partOfSpeech": "noun",
+    "definition": "An open channel or trough used to direct or divert liquids.",
+    "tier": "rare"
+  },
+  "focal": {
+    "ipa": "/ˈfoʊ.kl̩/",
+    "partOfSpeech": "adjective",
+    "definition": "Belonging to, concerning, or located at a focus (definite location).",
+    "tier": "rare"
+  },
+  "forge": {
+    "ipa": "/fɔɹd͡ʒ/",
+    "partOfSpeech": "noun",
+    "definition": "A furnace or hearth where metals are heated prior to hammering them into shape.",
+    "tier": "rare"
+  },
+  "fount": {
+    "ipa": "/faʊnt/",
+    "partOfSpeech": "noun",
+    "definition": "A natural source of water; a spring.",
+    "tier": "rare"
+  },
+  "fraud": {
+    "ipa": "/ˈfɹɔːd/",
+    "partOfSpeech": "noun",
+    "definition": "The crime of stealing or otherwise illegally obtaining money by deception.",
+    "tier": "rare"
+  },
+  "frisk": {
+    "ipa": "/fɹɪsk/",
+    "partOfSpeech": "verb",
+    "definition": "To search (someone) by feeling their body and clothing.",
+    "tier": "rare"
+  },
+  "frock": {
+    "ipa": "/fɹɑk/",
+    "partOfSpeech": "noun",
+    "definition": "A dress, a piece of clothing, which consists of a skirt and a cover for the upper body.",
+    "tier": "rare"
+  },
+  "fungi": {
+    "ipa": "/ˈfʌnd͡ʒaɪ/",
+    "partOfSpeech": "noun",
+    "definition": "Plural of fungus.",
+    "tier": "rare"
+  },
+  "gaffe": {
+    "ipa": "/ɡæf/",
+    "partOfSpeech": "noun",
+    "definition": "A foolish and embarrassing error, especially one made in public; a social blunder; a breach of etiquette.",
+    "tier": "rare"
+  },
+  "gamut": {
+    "ipa": "/ˈɡæm.ət/",
+    "partOfSpeech": "noun",
+    "definition": "A (normally) complete range.",
+    "tier": "rare"
+  },
+  "gawky": {
+    "ipa": "/ˈɡɔːki/",
+    "partOfSpeech": "adjective",
+    "definition": "Awkward, ungainly; lacking grace or dexterity in movement.",
+    "tier": "rare"
+  },
+  "ghoul": {
+    "ipa": "/ɡuːl/",
+    "partOfSpeech": "noun",
+    "definition": "A demon said to feed on corpses.",
+    "tier": "rare"
+  },
+  "giddy": {
+    "ipa": "/ˈɡɪd.i/",
+    "partOfSpeech": "adjective",
+    "definition": "Feeling a sense of spinning in the head, causing a perception of unsteadiness and being about to fall down; dizzy.",
+    "tier": "rare"
+  },
+  "glaze": {
+    "ipa": "/ɡleɪz/",
+    "partOfSpeech": "noun",
+    "definition": "The vitreous coating of pottery or porcelain; anything used as a coating or color in glazing.",
+    "tier": "rare"
+  },
+  "glint": {
+    "ipa": "/ɡlɪnt/",
+    "partOfSpeech": "noun",
+    "definition": "A short flash of light, usually when reflected off a shiny surface.",
+    "tier": "rare"
+  },
+  "gorge": {
+    "ipa": "/ɡɔɹd͡ʒ/",
+    "partOfSpeech": "noun",
+    "definition": "A deep, narrow passage with steep, rocky sides, particularly one with a stream running through it; a ravine.",
+    "tier": "rare"
+  },
+  "graft": {
+    "ipa": "/ɡɹæft/",
+    "partOfSpeech": "noun",
+    "definition": "A small shoot or scion of a tree inserted in another tree, the stock of which is to support and nourish it.",
+    "tier": "rare"
+  },
+  "graze": {
+    "ipa": "/ɡɹeɪz/",
+    "partOfSpeech": "verb",
+    "definition": "To feed on; to eat (growing herbage); to eat grass from (a pasture).",
+    "tier": "rare"
+  },
+  "gripe": {
+    "ipa": "/ɡɹaɪp/",
+    "partOfSpeech": "verb",
+    "definition": "To complain; to whine.",
+    "tier": "rare"
+  },
+  "grout": {
+    "ipa": "/ɡɹaʊt/",
+    "partOfSpeech": "noun",
+    "definition": "A thin mortar used to fill the gaps between tiles and cavities in masonry.",
+    "tier": "rare"
+  },
+  "guise": {
+    "ipa": "/ˈɡaɪz/",
+    "partOfSpeech": "noun",
+    "definition": "A misleading appearance; a cover, a cloak.",
+    "tier": "rare"
+  },
+  "gumbo": {
+    "ipa": "/ˈɡʌm.boʊ/",
+    "partOfSpeech": "noun",
+    "definition": "A soup or stew popular in Louisiana, consisting of a strong stock, meat or shellfish, and a thickener (often okra).",
+    "tier": "rare"
+  },
+  "guppy": {
+    "ipa": "/ˈɡʌpi/",
+    "partOfSpeech": "noun",
+    "definition": "A species of tiny freshwater fish, Poecilia reticulata, popular in home aquariums.",
+    "tier": "rare"
+  },
+  "havoc": {
+    "ipa": "/ˈhævək/",
+    "partOfSpeech": "noun",
+    "definition": "Widespread devastation and destruction.",
+    "tier": "rare"
+  },
+  "heath": {
+    "ipa": "/hiːθ/",
+    "partOfSpeech": "noun",
+    "definition": "A tract of level uncultivated land with sandy soil and scrubby vegetation; heathland.",
+    "tier": "rare"
+  },
+  "helix": {
+    "ipa": "/ˈhiːlɪks/",
+    "partOfSpeech": "noun",
+    "definition": "The three-dimensional curve seen in a screw or a spiral staircase.",
+    "tier": "rare"
+  },
+  "hoist": {
+    "ipa": "/hɔɪst/",
+    "partOfSpeech": "verb",
+    "definition": "To raise; to lift; to elevate.",
+    "tier": "rare"
+  },
+  "hound": {
+    "ipa": "/haʊnd/",
+    "partOfSpeech": "noun",
+    "definition": "A dog, particularly a breed with a good sense of smell developed for hunting other animals.",
+    "tier": "rare"
+  },
+  "hutch": {
+    "ipa": "/hʌt͡ʃ/",
+    "partOfSpeech": "noun",
+    "definition": "A coop or cage for keeping small animals (rabbits, guinea pigs, dogs, etc).",
+    "tier": "rare"
+  },
+  "idler": {
+    "ipa": "/ˈaɪ̯dlɚ/",
+    "partOfSpeech": "noun",
+    "definition": "One who idles; one who spends their time in inaction.",
+    "tier": "rare"
+  },
+  "imply": {
+    "ipa": "/ɪmˈplaɪ/",
+    "partOfSpeech": "verb",
+    "definition": "To hint; to insinuate; to suggest tacitly and avoid a direct statement.",
+    "tier": "rare"
+  },
+  "inlay": {
+    "ipa": "/ɪnˈleɪ/",
+    "partOfSpeech": "verb",
+    "definition": "To place (pieces of a foreign material) within another material to form a decorative design.",
+    "tier": "rare"
+  },
+  "jaunt": {
+    "ipa": "/d͡ʒɔnt/",
+    "partOfSpeech": "noun",
+    "definition": "A short excursion for pleasure or refreshment; a ramble; a short journey.",
+    "tier": "rare"
+  },
+  "jerky": {
+    "ipa": "/ˈd͡ʒɝki/",
+    "partOfSpeech": "noun",
+    "definition": "Lean meat cured and preserved by cutting into thin strips and air-drying in the sun.",
+    "tier": "rare"
+  },
+  "jiffy": {
+    "ipa": "/ˈd͡ʒɪ.fi/",
+    "partOfSpeech": "noun",
+    "definition": "A very short, unspecified length of time.",
+    "tier": "rare"
+  },
+  "jumbo": {
+    "ipa": "/ˈd͡ʒʌmboʊ/",
+    "partOfSpeech": "adjective",
+    "definition": "Especially large or powerful.",
+    "tier": "rare"
+  },
+  "kebab": {
+    "ipa": "/kəˈbɑb/",
+    "partOfSpeech": "noun",
+    "definition": "A dish usually made of cut meat roasted on a skewer or spit, especially one based on Middle Eastern or South Asian cuisine.",
+    "tier": "rare"
+  },
+  "knack": {
+    "ipa": "/næk/",
+    "partOfSpeech": "noun",
+    "definition": "A readiness in performance; aptness at doing something.",
+    "tier": "rare"
+  },
+  "knead": {
+    "ipa": "/niːd/",
+    "partOfSpeech": "verb",
+    "definition": "To work and press into a mass, usually with the hands.",
+    "tier": "rare"
+  },
+  "knell": {
+    "ipa": "/nɛl/",
+    "partOfSpeech": "verb",
+    "definition": "To ring a bell slowly, especially for a funeral; to toll.",
+    "tier": "rare"
+  },
+  "lance": {
+    "ipa": "/læns/",
+    "partOfSpeech": "noun",
+    "definition": "A weapon of war, consisting of a long shaft or handle and a steel blade or head; a spear carried by horsemen.",
+    "tier": "rare"
+  },
+  "lapse": {
+    "ipa": "/læps/",
+    "partOfSpeech": "noun",
+    "definition": "A temporary failure; a slip.",
+    "tier": "rare"
+  },
+  "lasso": {
+    "ipa": "/ˈlæs.oʊ/",
+    "partOfSpeech": "noun",
+    "definition": "A long rope with a sliding loop on one end, generally used in ranching to catch cattle and horses.",
+    "tier": "rare"
+  },
+  "lathe": {
+    "ipa": "/leɪð/",
+    "partOfSpeech": "noun",
+    "definition": "A machine tool used to shape a piece of material, or workpiece, by rotating the workpiece against a cutting tool.",
+    "tier": "rare"
+  },
+  "ledge": {
+    "ipa": "/lɛd͡ʒ/",
+    "partOfSpeech": "noun",
+    "definition": "A narrow surface projecting horizontally from a wall, cliff, or other surface.",
+    "tier": "rare"
+  },
+  "libel": {
+    "ipa": "/ˈlaɪbəl/",
+    "partOfSpeech": "noun",
+    "definition": "A written or pictorial false statement which unjustly seeks to damage someone's reputation.",
+    "tier": "rare"
+  },
+  "limbo": {
+    "ipa": "/ˈlɪmboʊ/",
+    "partOfSpeech": "noun",
+    "definition": "Any in-between place, or condition or state, of neglect or oblivion which results in deadlock, delay, or some other unresolved status.",
+    "tier": "rare"
+  },
+  "lipid": {
+    "ipa": "/ˈlɪpɪd/",
+    "partOfSpeech": "noun",
+    "definition": "Any of a group of organic compounds including the fats, oils, waxes, sterols, and triglycerides.",
+    "tier": "rare"
+  },
+  "loath": {
+    "ipa": "/loʊθ/",
+    "partOfSpeech": "adjective",
+    "definition": "Averse, disinclined; reluctant, unwilling.",
+    "tier": "rare"
+  },
+  "locus": {
+    "ipa": "/ˈloʊkəs/",
+    "partOfSpeech": "noun",
+    "definition": "A place or locality, especially a centre of activity or the scene of a crime.",
+    "tier": "rare"
+  },
+  "lumen": {
+    "ipa": "/ˈlumən/",
+    "partOfSpeech": "noun",
+    "definition": "In the International System of Units, the derived unit of luminous flux.",
+    "tier": "rare"
+  },
+  "lymph": {
+    "ipa": "/lɪmf/",
+    "partOfSpeech": "noun",
+    "definition": "A colourless, watery, coagulable bodily fluid which bathes the tissues and is carried by the lymphatic system into the bloodstream.",
+    "tier": "rare"
+  },
+  "magma": {
+    "ipa": "/ˈmæɡ.mə/",
+    "partOfSpeech": "noun",
+    "definition": "A mixture of molten silicate rock, crystals, and gas within the earth, which may be erupted as lava or cool in place to form igneous intrusions.",
+    "tier": "rare"
+  },
+  "mange": {
+    "ipa": "/ˈmeɪ̯nd͡ʒ/",
+    "partOfSpeech": "noun",
+    "definition": "A skin disease of nonhuman mammals caused by parasitic mites (Sarcoptes spp., Demodecidae spp.).",
+    "tier": "rare"
+  },
+  "mania": {
+    "ipa": "/ˈmeɪ.ni.ə/",
+    "partOfSpeech": "noun",
+    "definition": "Excessive or unreasonable desire; insane passion affecting one or many people; fanaticism.",
+    "tier": "rare"
+  },
+  "mauve": {
+    "ipa": "/mɔv/",
+    "partOfSpeech": "noun",
+    "definition": "A pale purple or violet colour.",
+    "tier": "rare"
+  },
+  "melee": {
+    "ipa": "/ˈmeɪˌleɪ/",
+    "partOfSpeech": "noun",
+    "definition": "A battle fought at close range, one not involving ranged weapons; hand-to-hand combat; brawling.",
+    "tier": "rare"
+  },
+  "mimic": {
+    "ipa": "/ˈmɪm.ɪk/",
+    "partOfSpeech": "verb",
+    "definition": "To imitate, especially in order to ridicule.",
+    "tier": "rare"
+  },
+  "miser": {
+    "ipa": "/ˈmaɪzə(ɹ)/",
+    "partOfSpeech": "noun",
+    "definition": "A person who hoards money rather than spending it; one who is cheap or extremely parsimonious.",
+    "tier": "rare"
+  },
+  "mocha": {
+    "ipa": "/ˈmoʊkə/",
+    "partOfSpeech": "noun",
+    "definition": "A coffee drink with chocolate syrup added, or a serving thereof.",
+    "tier": "rare"
+  },
+  "moped": {
+    "ipa": "/ˈmoʊ.pɛd/",
+    "partOfSpeech": "noun",
+    "definition": "A lightweight, two-wheeled vehicle equipped with a small motor and pedals, designed to go no faster than some specified speed limit.",
+    "tier": "rare"
+  },
+  "mourn": {
+    "ipa": "/mɔɹn/",
+    "partOfSpeech": "verb",
+    "definition": "To express sadness or sorrow for; to grieve over (especially a death).",
+    "tier": "rare"
+  },
+  "mural": {
+    "ipa": "/ˈmjʊɹəl/",
+    "partOfSpeech": "noun",
+    "definition": "A large painting, usually drawn on a wall.",
+    "tier": "rare"
+  },
+  "myrrh": {
+    "ipa": "/mɜɹ/",
+    "partOfSpeech": "noun",
+    "definition": "A red-brown resinous material, the dried sap of a tree of the genus Commiphora, especially Commiphora myrrha, used as perfume, incense, or medicine.",
+    "tier": "rare"
+  },
+  "natal": {
+    "ipa": "/ˈneɪtəl/",
+    "partOfSpeech": "adjective",
+    "definition": "Of or relating to birth.",
+    "tier": "rare"
+  },
+  "nexus": {
+    "ipa": "/ˈnɛksəs/",
+    "partOfSpeech": "noun",
+    "definition": "A form or state of connection.",
+    "tier": "rare"
+  },
+  "nifty": {
+    "ipa": "/ˈnɪfti/",
+    "partOfSpeech": "adjective",
+    "definition": "Good, smart; useful or beneficial, often in an impressively clever way.",
+    "tier": "rare"
+  },
+  "notch": {
+    "ipa": "/nɑtʃ/",
+    "partOfSpeech": "noun",
+    "definition": "A V-shaped cut.",
+    "tier": "rare"
+  },
+  "nylon": {
+    "ipa": "/ˈnaɪlɑn/",
+    "partOfSpeech": "noun",
+    "definition": "Originally, the DuPont company trade name for polyamide.",
+    "tier": "rare"
+  },
+  "offal": {
+    "ipa": "/ˈɔfəl/",
+    "partOfSpeech": "noun",
+    "definition": "The internal organs of an animal (entrails or innards), used as food.",
+    "tier": "rare"
+  },
+  "omega": {
+    "ipa": "/oʊˈmeɪ.ɡə/",
+    "partOfSpeech": "noun",
+    "definition": "The twenty-fourth letter of the Classical and the Modern Greek alphabet.",
+    "tier": "rare"
+  },
+  "optic": {
+    "ipa": "/ˈɑp.tɪk/",
+    "partOfSpeech": "adjective",
+    "definition": "Of, or relating to the eye or to vision.",
+    "tier": "rare"
+  },
+  "ounce": {
+    "ipa": "/aʊns/",
+    "partOfSpeech": "noun",
+    "definition": "An avoirdupois ounce, weighing 1/16 of an avoirdupois pound, or 28.349523125 grams.",
+    "tier": "rare"
+  },
+  "ozone": {
+    "ipa": "/ˈoʊzoʊn/",
+    "partOfSpeech": "noun",
+    "definition": "An allotrope of oxygen (symbol O₃) having three atoms in the molecule instead of the usual two; it is a toxic gas.",
+    "tier": "rare"
+  },
+  "pagan": {
+    "ipa": "/ˈpeɪɡən/",
+    "partOfSpeech": "noun",
+    "definition": "An adherent of any of various often polytheistic religions that were indigenous to many parts of the world before the spread of Christianity and other Abrahamic religions.",
+    "tier": "rare"
+  },
+  "papal": {
+    "ipa": "/ˈpeɪpəl/",
+    "partOfSpeech": "adjective",
+    "definition": "Having to do with the pope or the papacy.",
+    "tier": "rare"
+  },
+  "parry": {
+    "ipa": "/ˈpæɹ.i/",
+    "partOfSpeech": "verb",
+    "definition": "To avoid, deflect, or ward off (an attack, a blow, an argument, etc.).",
+    "tier": "rare"
+  },
+  "patio": {
+    "ipa": "/ˈpæt.i.oʊ/",
+    "partOfSpeech": "noun",
+    "definition": "A paved outside area, adjoining a house, used for dining or recreation.",
+    "tier": "rare"
+  },
+  "peril": {
+    "ipa": "/ˈpɛɹɪl/",
+    "partOfSpeech": "noun",
+    "definition": "A situation of serious and immediate danger.",
+    "tier": "rare"
+  },
+  "phlox": {
+    "ipa": "/flɑks/",
+    "partOfSpeech": "noun",
+    "definition": "Any flowering plant of the genus Phlox.",
+    "tier": "rare"
+  },
+  "pithy": {
+    "ipa": "/ˈpɪθi/",
+    "partOfSpeech": "adjective",
+    "definition": "Concise and meaningful.",
+    "tier": "rare"
+  },
+  "pivot": {
+    "ipa": "/ˈpɪv.ɪt/",
+    "partOfSpeech": "noun",
+    "definition": "A thing on which something turns; specifically a metal pointed pin or short shaft in machinery, such as the end of an axle or spindle.",
+    "tier": "rare"
+  },
+  "pleat": {
+    "ipa": "/pliːt/",
+    "partOfSpeech": "noun",
+    "definition": "A fold in the fabric of a garment, usually a skirt, as a part of the design of the garment.",
+    "tier": "rare"
+  },
+  "plush": {
+    "ipa": "/plʌʃ/",
+    "partOfSpeech": "adjective",
+    "definition": "Very expensive, or appearing expensive; opulent, luxurious.",
+    "tier": "rare"
+  },
+  "polka": {
+    "ipa": "/ˈpoʊ(l)kə/",
+    "partOfSpeech": "noun",
+    "definition": "A lively dance originating in Bohemia.",
+    "tier": "rare"
+  },
+  "posit": {
+    "ipa": "/ˈpɑzɪt/",
+    "partOfSpeech": "verb",
+    "definition": "To assume the existence of; to postulate.",
+    "tier": "rare"
+  },
+  "posse": {
+    "ipa": "/ˈpɑs.i/",
+    "partOfSpeech": "noun",
+    "definition": "A group or company of people, originally especially one having hostile intent; a throng, a crowd.",
+    "tier": "rare"
+  },
+  "preen": {
+    "ipa": "/pɹiːn/",
+    "partOfSpeech": "verb",
+    "definition": "To groom; to trim or dress the feathers with the beak.",
+    "tier": "rare"
+  },
+  "probe": {
+    "ipa": "/pɹoʊb/",
+    "partOfSpeech": "noun",
+    "definition": "Any of various medical instruments used to explore wounds, organs, etc.",
+    "tier": "rare"
+  },
+  "prose": {
+    "ipa": "/ˈpɹoʊz/",
+    "partOfSpeech": "noun",
+    "definition": "Language, particularly written language, not intended as poetry.",
+    "tier": "rare"
+  },
+  "prune": {
+    "ipa": "/pɹun/",
+    "partOfSpeech": "noun",
+    "definition": "The dried, wrinkled fruit of certain species of plum.",
+    "tier": "rare"
+  },
+  "psalm": {
+    "ipa": "/sɑm/",
+    "partOfSpeech": "noun",
+    "definition": "A sacred song; a poetical composition for use in the praise or worship of God.",
+    "tier": "rare"
+  },
+  "putty": {
+    "ipa": "/ˈpʌti/",
+    "partOfSpeech": "noun",
+    "definition": "A form of cement, made from linseed oil and whiting, used to fixate panes of glass.",
+    "tier": "rare"
+  },
+  "quail": {
+    "ipa": "/kweɪl/",
+    "partOfSpeech": "noun",
+    "definition": "Any of various small game birds of the Old World family Phasianidae or of the New World family Odontophoridae.",
+    "tier": "rare"
+  },
+  "quark": {
+    "ipa": "/kwɑɹk/",
+    "partOfSpeech": "noun",
+    "definition": "In the Standard Model, one of a number of elementary subatomic particles having fractional electric charge that forms matter.",
+    "tier": "rare"
+  },
+  "query": {
+    "ipa": "/ˈkwɪɹ.i/",
+    "partOfSpeech": "noun",
+    "definition": "A question, an inquiry (US), an enquiry (UK).",
+    "tier": "rare"
+  },
+  "rabid": {
+    "ipa": "/ˈɹæbɪd/",
+    "partOfSpeech": "adjective",
+    "definition": "Affected with rabies.",
+    "tier": "rare"
+  },
+  "radon": {
+    "ipa": "/ˈɹeɪdɒn/",
+    "partOfSpeech": "noun",
+    "definition": "The chemical element with atomic number 86. It is an odorless, colorless, chemically inert but radioactive noble gas.",
+    "tier": "rare"
+  },
+  "raven": {
+    "ipa": "/ˈɹeɪvən/",
+    "partOfSpeech": "noun",
+    "definition": "Any of several, generally large, species of birds in the genus Corvus with lustrous black plumage; especially the common raven (Corvus corax).",
+    "tier": "rare"
+  },
+  "regal": {
+    "ipa": "/ˈɹiːɡəl/",
+    "partOfSpeech": "adjective",
+    "definition": "Of, pertaining to, or suitable for royalty.",
+    "tier": "rare"
+  },
+  "relic": {
+    "ipa": "/ˈɹɛlɪk/",
+    "partOfSpeech": "noun",
+    "definition": "Something old and outdated, possibly kept for sentimental reasons.",
+    "tier": "rare"
+  },
+  "repel": {
+    "ipa": "/ɹɪˈpɛl/",
+    "partOfSpeech": "verb",
+    "definition": "To drive back (an assailant, advancing force etc.).",
+    "tier": "rare"
+  },
+  "resin": {
+    "ipa": "/ˈɹɛzɪn/",
+    "partOfSpeech": "noun",
+    "definition": "A viscous water-insoluble hydrocarbon exudate of certain plants.",
+    "tier": "rare"
+  },
+  "rhyme": {
+    "ipa": "/ɹaɪm/",
+    "partOfSpeech": "noun",
+    "definition": "A word that rhymes with another.",
+    "tier": "rare"
+  },
+  "rogue": {
+    "ipa": "/ˈɹoʊɡ/",
+    "partOfSpeech": "noun",
+    "definition": "A scoundrel, rascal or unprincipled, deceitful, and unreliable person.",
+    "tier": "rare"
+  },
+  "rouge": {
+    "ipa": "/ˈɹuːʒ/",
+    "partOfSpeech": "noun",
+    "definition": "Red or pink makeup to add colour to the cheeks; blusher.",
+    "tier": "rare"
+  },
+  "rowdy": {
+    "ipa": "/ˈɹaʊ̯di/",
+    "partOfSpeech": "adjective",
+    "definition": "Loud and disorderly; riotous; boisterous.",
+    "tier": "rare"
+  },
+  "rumba": {
+    "ipa": "/ˈɹʊmbə/",
+    "partOfSpeech": "noun",
+    "definition": "A slow-paced Cuban partner dance in 4:4 time.",
+    "tier": "rare"
+  },
+  "rupee": {
+    "ipa": "/ɹuˈpi/",
+    "partOfSpeech": "noun",
+    "definition": "Any of the monetary currencies used in modern India, Mauritius, Nepal, Pakistan, the Seychelles, or Sri Lanka.",
+    "tier": "rare"
+  },
+  "salve": {
+    "ipa": "/sæ(l)v/",
+    "partOfSpeech": "noun",
+    "definition": "An ointment, cream, or balm with soothing, healing, or calming effects.",
+    "tier": "rare"
+  },
+  "satyr": {
+    "ipa": "/ˈseɪtɚ/",
+    "partOfSpeech": "noun",
+    "definition": "A sylvan deity or demigod, male companion of Pan or Dionysus, represented as part man and part goat.",
+    "tier": "rare"
+  },
+  "scald": {
+    "ipa": "/skɔld/",
+    "partOfSpeech": "verb",
+    "definition": "To burn with hot liquid.",
+    "tier": "rare"
+  },
+  "scone": {
+    "ipa": "/skoʊ̯n/",
+    "partOfSpeech": "noun",
+    "definition": "A small, rich, pastry or quick bread, sometimes baked on a griddle.",
+    "tier": "rare"
+  },
+  "scour": {
+    "ipa": "/ˈskaʊɚ/",
+    "partOfSpeech": "verb",
+    "definition": "To clean, polish, or wash (something) by rubbing and scrubbing it vigorously, frequently with an abrasive or cleaning agent.",
+    "tier": "rare"
+  },
+  "sepia": {
+    "ipa": "/ˈsipiə/",
+    "partOfSpeech": "noun",
+    "definition": "A dark brown pigment made from the secretions of the cuttlefish.",
+    "tier": "rare"
+  },
+  "shale": {
+    "ipa": "/ʃeɪl/",
+    "partOfSpeech": "noun",
+    "definition": "A fine-grained sedimentary rock of a thin, laminated, and often friable, structure.",
+    "tier": "rare"
+  },
+  "sheen": {
+    "ipa": "/ʃiːn/",
+    "partOfSpeech": "noun",
+    "definition": "Splendor; radiance; shininess.",
+    "tier": "rare"
+  },
+  "shrew": {
+    "ipa": "/ʃɹuː/",
+    "partOfSpeech": "noun",
+    "definition": "Any of numerous small, mouselike, chiefly nocturnal, mammals of the family Soricidae.",
+    "tier": "rare"
+  },
+  "siege": {
+    "ipa": "/siːd͡ʒ/",
+    "partOfSpeech": "noun",
+    "definition": "A prolonged military assault or a blockade of a city or fortress with the intent of conquering by force or attrition.",
+    "tier": "rare"
+  },
+  "skein": {
+    "ipa": "/skeɪn/",
+    "partOfSpeech": "noun",
+    "definition": "A quantity of thread, yarn, etc., wound on a reel then removed and loosely knotted into an oblong shape.",
+    "tier": "rare"
+  },
+  "skulk": {
+    "ipa": "/skʌlk/",
+    "partOfSpeech": "verb",
+    "definition": "To move in a stealthy or furtive way; to come or go while trying to avoid detection.",
+    "tier": "rare"
+  },
+  "sloop": {
+    "ipa": "/sluːp/",
+    "partOfSpeech": "noun",
+    "definition": "A single-masted sailboat with only one headsail.",
+    "tier": "rare"
+  },
+  "smirk": {
+    "ipa": "/smɝk/",
+    "partOfSpeech": "noun",
+    "definition": "An uneven, often crooked smile that is insolent, self-satisfied, conceited or scornful.",
+    "tier": "rare"
+  },
+  "smock": {
+    "ipa": "/smɑk/",
+    "partOfSpeech": "noun",
+    "definition": "A loose garment worn as protection by a painter, etc.",
+    "tier": "rare"
+  },
+  "sonar": {
+    "ipa": "/ˈsoʊ.nɑːɹ/",
+    "partOfSpeech": "noun",
+    "definition": "Artificial echolocation by use of electronic equipment, with hydrophones to locate objects underwater, using the same wave-analysis principles that radar uses.",
+    "tier": "rare"
+  },
+  "spawn": {
+    "ipa": "/spɔn/",
+    "partOfSpeech": "verb",
+    "definition": "To produce or deposit (eggs) in water.",
+    "tier": "rare"
+  },
+  "spire": {
+    "ipa": "/ˈspaɪ.ɚ/",
+    "partOfSpeech": "noun",
+    "definition": "A tapering structure built on a roof or tower, especially as one of the central architectural features of a church or cathedral roof.",
+    "tier": "rare"
+  },
+  "sprig": {
+    "ipa": "/spɹɪɡ/",
+    "partOfSpeech": "noun",
+    "definition": "A small shoot or twig of a tree or other plant; a spray.",
+    "tier": "rare"
+  },
+  "squid": {
+    "ipa": "/skwɪd/",
+    "partOfSpeech": "noun",
+    "definition": "Any of several carnivorous marine cephalopod mollusks, of the order Teuthida, having a mantle, eight arms, and a pair of tentacles.",
+    "tier": "rare"
+  },
+  "staid": {
+    "ipa": "/steɪd/",
+    "partOfSpeech": "adjective",
+    "definition": "Not capricious or impulsive; sedate, serious, sober.",
+    "tier": "rare"
+  },
+  "stoic": {
+    "ipa": "/ˈstoʊ.ɪk/",
+    "partOfSpeech": "noun",
+    "definition": "A person indifferent to pleasure or pain.",
+    "tier": "rare"
+  },
+  "strut": {
+    "ipa": "/stɹʌt/",
+    "partOfSpeech": "verb",
+    "definition": "Of a peacock or other fowl: to stand or walk stiffly, with the tail erect and spread out.",
+    "tier": "rare"
+  },
+  "suede": {
+    "ipa": "/sweɪd/",
+    "partOfSpeech": "noun",
+    "definition": "A type of soft leather, made from calfskin, with a brushed texture to resemble fabric, often used to make boots, clothing and fashion accessories.",
+    "tier": "rare"
+  },
+  "swirl": {
+    "ipa": "/swɝl/",
+    "partOfSpeech": "verb",
+    "definition": "To twist or whirl, as an eddy.",
+    "tier": "rare"
+  },
+  "swoon": {
+    "ipa": "/swuːn/",
+    "partOfSpeech": "noun",
+    "definition": "A faint.",
+    "tier": "rare"
+  },
+  "taboo": {
+    "ipa": "/təˈbuː/",
+    "partOfSpeech": "noun",
+    "definition": "An inhibition or ban that results from social custom or emotional aversion.",
+    "tier": "rare"
+  },
+  "taint": {
+    "ipa": "/teɪnt/",
+    "partOfSpeech": "noun",
+    "definition": "A contamination, decay or putrefaction, especially in food.",
+    "tier": "rare"
+  },
+  "tango": {
+    "ipa": "/ˈtæ̝ŋɡoʊ̯/",
+    "partOfSpeech": "noun",
+    "definition": "A standard ballroom dance in 4/4 time; or a social dance, the Argentine tango.",
+    "tier": "rare"
+  },
+  "tarot": {
+    "ipa": "/ˈtæ.ɹoʊ/",
+    "partOfSpeech": "noun",
+    "definition": "Any of the set of 78 playing cards (divided into five suits, including one of permanent trumps), often used for mystical divination.",
+    "tier": "rare"
+  },
+  "taunt": {
+    "ipa": "/tɔnt/",
+    "partOfSpeech": "verb",
+    "definition": "To make fun of (someone); to goad (a person) into responding, often in an aggressive manner.",
+    "tier": "rare"
+  },
+  "tenet": {
+    "ipa": "/ˈtɛnɪt/",
+    "partOfSpeech": "noun",
+    "definition": "An opinion, belief, or principle that is held as absolute truth by someone or especially an organization.",
+    "tier": "rare"
+  },
+  "tepid": {
+    "ipa": "/ˈtɛpɪd/",
+    "partOfSpeech": "adjective",
+    "definition": "Lukewarm; neither warm nor cool.",
+    "tier": "rare"
+  },
+  "thyme": {
+    "ipa": "/taɪm/",
+    "partOfSpeech": "noun",
+    "definition": "Any plant of the labiate genus Thymus, such as garden thyme (Thymus vulgaris), a warm, pungent aromatic, that is much used to give a relish to seasoning and soups.",
+    "tier": "rare"
+  },
+  "titan": {
+    "ipa": "/ˈtaɪtən/",
+    "partOfSpeech": "noun",
+    "definition": "Something or someone of very large stature, greatness, or godliness.",
+    "tier": "rare"
+  },
+  "topaz": {
+    "ipa": "/ˈtoʊˌpæz/",
+    "partOfSpeech": "noun",
+    "definition": "A silicate mineral of aluminium and fluorine, usually tinted by impurities.",
+    "tier": "rare"
+  },
+  "torso": {
+    "ipa": "/ˈtoɹ.soʊ̯/",
+    "partOfSpeech": "noun",
+    "definition": "The main part of the (human) body that extends from the neck to the groin, excluding the head and limbs.",
+    "tier": "rare"
+  },
+  "trawl": {
+    "ipa": "/tɹɔːl/",
+    "partOfSpeech": "noun",
+    "definition": "A net or dragnet used for trawling.",
+    "tier": "rare"
+  },
+  "triad": {
+    "ipa": "/ˈtɹaɪ.æd/",
+    "partOfSpeech": "noun",
+    "definition": "A grouping of three.",
+    "tier": "rare"
+  },
+  "trope": {
+    "ipa": "/tɹoʊp/",
+    "partOfSpeech": "noun",
+    "definition": "Something recurring across a genre or type of art or literature; a motif.",
+    "tier": "rare"
+  },
+  "truce": {
+    "ipa": "/tɹus/",
+    "partOfSpeech": "noun",
+    "definition": "A period of time in which no fighting takes place due to an agreement between the opposed parties.",
+    "tier": "rare"
+  },
+  "truss": {
+    "ipa": "/tɹʌs/",
+    "partOfSpeech": "noun",
+    "definition": "A structure made up of one or more triangular units made from straight beams of wood or metal, which is used to support a structure as in a roof or bridge.",
+    "tier": "rare"
+  },
+  "tunic": {
+    "ipa": "/ˈtjuːnɪk/",
+    "partOfSpeech": "noun",
+    "definition": "A garment worn over the torso, with or without sleeves, and of various lengths reaching from the hips to the ankles.",
+    "tier": "rare"
+  },
+  "twine": {
+    "ipa": "/twaɪn/",
+    "partOfSpeech": "noun",
+    "definition": "A strong thread composed of two or three smaller threads or strands twisted together.",
+    "tier": "rare"
+  },
+  "ulcer": {
+    "ipa": "/ˈʌlsɚ/",
+    "partOfSpeech": "noun",
+    "definition": "An open sore of the skin, eyes or mucous membrane, often caused by an initial abrasion and generally maintained by an inflammation and/or an infection.",
+    "tier": "rare"
+  },
+  "usher": {
+    "ipa": "/ˈʌʃəɹ/",
+    "partOfSpeech": "noun",
+    "definition": "A person, in a church, cinema etc., who escorts people to their seats.",
+    "tier": "rare"
+  },
+  "usury": {
+    "ipa": "/ˈjuʒəɹi/",
+    "partOfSpeech": "noun",
+    "definition": "An exorbitant rate of interest, in excess of any legal rates or at least immorally.",
+    "tier": "rare"
+  },
+  "valet": {
+    "ipa": "/ˈvæleɪ/",
+    "partOfSpeech": "noun",
+    "definition": "A man's personal male attendant, responsible for his clothes and appearance.",
+    "tier": "rare"
+  },
+  "venom": {
+    "ipa": "/ˈvɛnəm/",
+    "partOfSpeech": "noun",
+    "definition": "An animal toxin intended for defensive or offensive use; a biological poison delivered by bite, sting, etc., to protect an animal or to kill its prey.",
+    "tier": "rare"
+  },
+  "vicar": {
+    "ipa": "/ˈvɪkɚ/",
+    "partOfSpeech": "noun",
+    "definition": "In the Church of England, the priest of a parish, receiving a salary or stipend but not tithes.",
+    "tier": "rare"
+  },
+  "viola": {
+    "ipa": "/viˈoʊlə/",
+    "partOfSpeech": "noun",
+    "definition": "A bowed tenor instrument larger than a violin but smaller than a cello, used in orchestras and string quartets.",
+    "tier": "rare"
+  },
+  "visor": {
+    "ipa": "/ˈvaɪzɚ/",
+    "partOfSpeech": "noun",
+    "definition": "The fore piece of a cap, projecting over, and protecting the eyes.",
+    "tier": "rare"
+  },
+  "vista": {
+    "ipa": "/ˈvɪstə/",
+    "partOfSpeech": "noun",
+    "definition": "A distant view or prospect, especially one seen through some opening, avenue or passage.",
+    "tier": "rare"
+  },
+  "vogue": {
+    "ipa": "/voʊɡ/",
+    "partOfSpeech": "noun",
+    "definition": "The prevailing fashion or style.",
+    "tier": "rare"
+  },
+  "vowel": {
+    "ipa": "/ˈvaʊ.əl/",
+    "partOfSpeech": "noun",
+    "definition": "A sound produced by the vocal cords with relatively little restriction of the oral cavity, forming the prominent sound of a syllable.",
+    "tier": "rare"
+  },
+  "wager": {
+    "ipa": "/ˈweɪ.d͡ʒɚ/",
+    "partOfSpeech": "noun",
+    "definition": "A bet; a stake; a pledge.",
+    "tier": "rare"
+  },
+  "waltz": {
+    "ipa": "/wɔlts/",
+    "partOfSpeech": "noun",
+    "definition": "A ballroom dance in 3/4 time.",
+    "tier": "rare"
+  },
+  "weary": {
+    "ipa": "/ˈwɪɹi/",
+    "partOfSpeech": "adjective",
+    "definition": "Having the strength exhausted by toil or exertion; tired; fatigued.",
+    "tier": "rare"
+  },
+  "wedge": {
+    "ipa": "/wɛd͡ʒ/",
+    "partOfSpeech": "noun",
+    "definition": "One of the simple machines; a piece of material, such as metal or wood, thick at one edge and tapered to a thin edge at the other.",
+    "tier": "rare"
+  },
+  "whelp": {
+    "ipa": "/wɛlp/",
+    "partOfSpeech": "noun",
+    "definition": "A young offspring of various carnivores, especially of a dog or a wolf.",
+    "tier": "rare"
+  },
+  "whine": {
+    "ipa": "/ˈwaɪ̯n/",
+    "partOfSpeech": "noun",
+    "definition": "A long-drawn, high-pitched complaining cry or sound.",
+    "tier": "rare"
+  },
+  "wield": {
+    "ipa": "/wiːld/",
+    "partOfSpeech": "verb",
+    "definition": "To handle with skill and ease, especially a weapon or tool.",
+    "tier": "rare"
+  },
+  "wince": {
+    "ipa": "/wɪns/",
+    "partOfSpeech": "verb",
+    "definition": "To flinch as if in pain or distress.",
+    "tier": "rare"
+  },
+  "woozy": {
+    "ipa": "/ˈwuːzi/",
+    "partOfSpeech": "adjective",
+    "definition": "Queasy, dizzy, or disoriented.",
+    "tier": "rare"
+  },
+  "wrest": {
+    "ipa": "/ɹɛst/",
+    "partOfSpeech": "verb",
+    "definition": "To obtain by pulling or violent force.",
+    "tier": "rare"
+  },
+  "yearn": {
+    "ipa": "/jɝn/",
+    "partOfSpeech": "verb",
+    "definition": "To have a strong desire for something or to do something; to long for or to do something.",
+    "tier": "rare"
+  },
+  "yokel": {
+    "ipa": "/ˈjoʊ.kəl/",
+    "partOfSpeech": "noun",
+    "definition": "A person from or living in the countryside, viewed as being unsophisticated or naive.",
     "tier": "rare"
   }
 }

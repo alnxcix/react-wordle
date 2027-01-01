@@ -56,9 +56,9 @@ function findSense(english) {
   let partOfSpeech;
   for (const line of english.replace(/<!--[\s\S]*?-->/g, "").split("\n")) {
     if (line.startsWith("=")) partOfSpeech = line.match(PARTS_OF_SPEECH)?.[1].toLowerCase();
-    if (!partOfSpeech || !/^#+ /.test(line)) continue;
+    if (!partOfSpeech || !/^#+[^#:*]/.test(line)) continue;
     const markup = line
-      .replace(/^#+ /, "")
+      .replace(/^#+ */, "")
       .replace(/<ref[\s\S]*?(<\/ref>|\/>)/g, "")
       .replace(/\{\{(senseno|sno)\|[^{}]*\}\}/g, "another sense") // Only resolves on the word's own page.
       .replace(
