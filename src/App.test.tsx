@@ -26,6 +26,9 @@ test("plays a round with both keyboards and reveals the definition only at the e
   expect(await screen.findByText(definition, { exact: false }, { timeout: 2000 })).toBeTruthy();
   expect(screen.getByRole("status").textContent).toBe("Solved in 2 tries!");
 
+  await user.click(screen.getByText("Show all meanings"));
+  expect(await screen.findByText(/mechanical lifting machine/)).toBeTruthy();
+
   await user.click(screen.getByRole("button", { name: "Play again" }));
   expect(screen.getByRole("status").textContent).toBe("Guess 1 of 6");
   expect(screen.queryByText(definition, { exact: false })).toBeNull();

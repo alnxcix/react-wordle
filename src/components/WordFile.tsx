@@ -1,5 +1,6 @@
 import type { Ref } from "react";
 import { WORDS } from "../game";
+import AllMeanings from "./AllMeanings";
 
 type Props = { ref: Ref<HTMLElement>; word: string | null; onPlayAgain: () => void };
 
@@ -34,6 +35,7 @@ const WordFile = ({ ref, word, onPlayAgain }: Props) => {
             <p className="definition">
               <span className="part-of-speech">[{entry.partOfSpeech}]</span> {entry.definition}
             </p>
+            <AllMeanings word={word} />
             <div className="word-actions">
               <button className="pill accent" onClick={onPlayAgain} type="button">
                 Play again

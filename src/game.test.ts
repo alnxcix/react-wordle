@@ -1,3 +1,4 @@
+import senses from "./data/senses.json";
 import wordList from "./data/word-list.json";
 import { keyMarks, loadSave, nextRound, rejectionFor, score, submitGuess, WORDS } from "./game";
 
@@ -76,6 +77,7 @@ test("resumes a stored round and survives a broken one", () => {
 
 test("words.json matches word-list.json (if this fails, run `npm run words`)", () => {
   expect(Object.keys(WORDS)).toEqual([...wordList.common, ...wordList.rare]);
+  expect(Object.keys(senses)).toEqual(Object.keys(WORDS));
   for (const [word, { ipa, definition }] of Object.entries(WORDS)) {
     expect(word).toMatch(/^[a-z]{5}$/);
     expect(ipa).toMatch(/^\/.+\/$/);
